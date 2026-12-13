@@ -28,7 +28,7 @@ Ada jeda sebentar sebelum Ayah bertanya, “Arga tahu soal Kamis?”
 
 “Baik, Yah.”
 
-Ayah kembali mengingatkanku supaya makan siang tepat waktu. Aku menjawab iya, lalu menutup telepon setelah berpamitan. Baru saja ponsel masuk ke saku, pesan dari Arga muncul.
+Ayah kembali mengingatkanku supaya makan siang tepat waktu. Aku menjawab iya, lalu berpamitan. Saat hendak memasukkan ponsel ke saku, notifikasi pesan dari Arga muncul.
 
 **Sudah telepon Ayah?**
 
@@ -40,7 +40,7 @@ Ayah kembali mengingatkanku supaya makan siang tepat waktu. Aku menjawab iya, la
 
 **Oke. Jangan pulang dulu sebelum makan.**
 
-Aku membaca pesan terakhir itu sambil berjalan kembali ke meja. Arga memang punya kebiasaan mengingatkan hal yang sama setiap kali tahu aku sedang sibuk. Kadang menyebalkan, terutama kalau dia mengirimnya tepat ketika aku sedang berniat menunda makan.
+Aku memasukkan ponsel ke tas. Arga memang punya kebiasaan mengingatkan hal yang sama setiap kali tahu aku sedang sibuk. Kadang menyebalkan, terutama kalau dia mengirimnya tepat ketika aku sedang berniat menunda makan.
 
 ***
 
@@ -54,15 +54,17 @@ Arga sudah duduk ketika aku tiba di kedai. Di depannya ada kopi, sementara segel
 
 “Belum. Aku mencegah masalah sebelum terjadi.”
 
-Aku mengambil gelas dan mencicipinya. Tehnya masih hangat, pas seperti yang biasa kupesan setelah pulang kerja. Arga kembali memperhatikan layar ponselnya, lalu meletakkannya ketika aku membuka tas.
+Aku mengambil gelas dan mencicipinya. Tehnya masih hangat, pas seperti yang biasa kupesan setelah pulang kerja.
 
 “Gimana hari ini?” tanyanya.
 
-“Lumayan. Nggak ada yang mendadak minta tambah kursi.”
+“Lumayan. Dari pagi rapat terus. Aku sampai lupa jam makan.”
 
-“Berarti hari ini lebih baik dari kemarin.”
+“Pantes tadi aku ingatkan.”
 
-“Jauh lebih baik.”
+“Seolah-olah kalau nggak diingatkan aku nggak bakal makan.”
+
+“Kadang memang begitu.”
 
 Pelayan datang mengantar buku menu. Arga mendorongnya ke arahku.
 
@@ -76,9 +78,9 @@ Aku melihat daftar menu, lalu memilih nasi goreng. Arga memesan makanan yang sam
 
 “Katanya jangan pulang sebelum makan,” kataku. “Kamu sendiri belum makan.”
 
-“Aku masih sempat.”
+“Aku tadi keburu berangkat.”
 
-“Alasan.”
+“Makanya jangan cuma sibuk ngurusin orang.”
 
 Dia mengambil tisu dari tanganku. “Iya, Bu.”
 
@@ -90,37 +92,29 @@ Setelah pesanan dicatat, kami kembali membicarakan Kamis. Aku memberitahunya Aya
 
 “Aku mau ikut. Tinggal mengatur waktunya.”
 
-“Kalau begitu, kabari aku besok setelah jelas.”
+“Kalau begitu, kabari aku besok setelah jelas. Aku juga akan tanya lagi ke Ayah kalau belum ada kabar.”
 
-Arga mengangguk. “Kita ketemu di lobi rumah sakit saja. Kamu berangkat dari rumah Ibu, aku dari rumah. Begitu Ayah kasih tahu perkiraan waktunya, kita cocokkan.”
+Arga mengangguk. “Kita ketemu di lobi rumah sakit saja. Kamu berangkat dari rumah Ibu, aku dari rumah. Nanti kita sesuaikan dengan waktu yang Ayah kasih.”
 
-“Iya. Aku juga akan tanya lagi ke Ayah kalau belum ada kabar.”
+“Iya.”
 
-“Kalau Ibu datang lebih dulu?”
+“Kalau Ibu tanya kenapa aku ikut?”
 
-“Kita tunggu di lobi. Kalau Ibu datang, kita gabung saja.”
+“Bilang saja Ayah yang minta kamu datang. Memang begitu, kan?”
 
-Arga menyendok nasi goreng yang baru datang. “Aku nggak perlu menyiapkan alasan khusus, kan?”
+“Terus kalau Ibu mulai bahas lamaran?”
 
-“Buat apa?”
+“Ya jawab seperti biasa. Belum ada yang perlu diubah.”
 
-“Kalau Ibu tanya kenapa aku ikut.”
+Arga mengaduk minumannya. “Baik. Berarti aku nggak perlu latihan jawaban.”
 
-“Kamu memang kenal Ayah. Bilang saja mau menjenguk.”
+“Memangnya kamu sudah menyiapkan?”
 
-“Sesederhana itu?”
+“Belum. Aku cuma tahu kalau latihan sama kamu, nanti malah ada yang salah.”
 
-“Memangnya kamu mau menjelaskan apa?”
+“Bagus kalau sadar.”
 
-“Nggak ada. Aku cuma memastikan.”
-
-Aku mengambil kerupuk dari piringnya. “Kamu kalau sudah mulai menyusun jawaban, malah kelihatan mencurigakan.”
-
-“Pengalaman menghadapi kamu membuatku harus siap.”
-
-“Enak saja.”
-
-Dia tertawa, lalu menggeser piring kerupuk ke tengah meja. Aku mengambil satu lagi. Arga menuangkan air putih ke gelasku ketika melihat tehku sudah habis. Aku tidak menolak.
+Makanan datang dan kami mulai makan. Arga menggeser piring kerupuk ke tengah meja. Aku mengambil satu, lalu satu lagi. Saat tehku habis, dia menuangkan air putih ke gelasku tanpa bertanya. Aku tetap melanjutkan cerita soal rapat tadi, sementara dia sesekali menyela untuk menanyakan bagian yang belum jelas.
 
 Ketika makanan habis, Arga memeriksa jam di ponselnya. Kami membereskan barang lalu keluar. Di depan kedai, dia memastikan aku membawa helm sebelum berjalan ke arah kendaraannya.
 
@@ -132,12 +126,16 @@ Ketika makanan habis, Arga memeriksa jam di ponselnya. Kami membereskan barang l
 
 “Pasti.”
 
-Arga tertawa dan melambaikan tangan sebelum pergi. Aku menyalakan motor.
+Arga mengangguk, lalu pergi lebih dulu. Aku memasang helm dan pulang.
 
-Di perjalanan pulang, ponselku bergetar saat berhenti di lampu merah. Pesan darinya masuk.
+Setelah sampai rumah, aku memarkir motor di tempat biasa dan mematikan mesin. Baru saja helm kulepas, ponselku bergetar.
 
-**Sampai rumah kabari.**
+**Sudah sampai?**
 
-Aku membalas singkat.
+**Baru. Kamu?**
 
-**Kamu juga.**
+**Sudah juga. Makasih sudah datang.**
+
+**Lho, kan aku juga mau makan.**
+
+Aku menyimpan ponsel dan membawa helm masuk.
