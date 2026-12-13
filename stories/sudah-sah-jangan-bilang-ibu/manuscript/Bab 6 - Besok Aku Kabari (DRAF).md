@@ -1,14 +1,14 @@
 **Bab 6: Besok Aku Kabari**
 
-Pukul setengah sembilan, aku menelepon Ayah dari ruang istirahat kantor. Pesan yang dikirimnya kemarin belum menjelaskan apa yang ingin dibicarakan. Daripada menunggu sampai siang, lebih baik kuselesaikan sekarang.
+Pukul setengah sembilan, aku menelepon Ayah dari ruang istirahat kantor. Pesan yang dikirimnya kemarin belum menjelaskan apa yang ingin dibicarakan. Daripada menunggu sampai siang, lebih baik aku menelepon Ayah sekarang.
 
 “Pagi, Yah.”
 
-“Pagi, Tik. Sudah sampai kantor?”
+“Pagi, Tik. Kamu sudah di kantor?”
 
 “Sudah. Kemarin Ayah bilang ada yang mau ditanyakan.”
 
-“Iya. Soal Kamis. Kamu bisa datang lebih pagi?”
+“Iya, Ayah mau tanya soal Kamis. Kamu bisa datang lebih pagi?”
 
 “Bisa. Ayah harus sudah di rumah sakit jam berapa?”
 
@@ -52,39 +52,15 @@ Arga sudah duduk ketika aku tiba di kedai. Di depannya ada kopi, sementara segel
 
 Aku duduk dan mengambil gelas. “Tumben sabar.”
 
-“Kalau aku pesan makanan duluan, nanti kamu bilang aku nggak nunggu.”
-
-“Aku pernah bilang begitu?”
-
-“Belum. Tapi kamu punya banyak komentar.”
+“Biar kamu nggak buru-buru.”
 
 Aku menyesap teh. Rasanya pas, tidak terlalu panas. Arga masih mengaduk kopinya ketika pelayan datang membawa buku menu.
 
 “Kamu mau makan apa?” tanyanya.
 
-Aku membuka halaman pertama. “Nasi goreng.”
+“Nasi goreng, seperti biasa.”
 
-“Sudah tahu.”
-
-Aku mengangkat kepala. “Terus kenapa tanya?”
-
-“Siapa tahu hari ini kamu berubah pikiran.”
-
-“Kalau sudah tahu jawabannya, ngapain ditanya?”
-
-Arga hanya tersenyum. Dia memesan nasi goreng juga. Setelah pelayan pergi, aku mengambil kerupuk dari piring kecil di tengah meja. Arga ikut meraih piring itu, tetapi tanganku lebih dulu sampai.
-
-“Ambil saja,” katanya.
-
-“Kamu duluan.”
-
-“Nanti kamu ambil lagi.”
-
-Aku mengambil satu, lalu mendorong piring itu ke arahnya. “Nah, sekarang giliran kamu.”
-
-Dia mengambil satu kerupuk sambil menggeleng kecil.
-
-Kami sempat membicarakan pekerjaan masing-masing. Arga bercerita singkat tentang rapat yang molor, sementara aku mengeluh soal satu klien yang mengubah permintaan menjelang tenggat. Dia mendengarkan sambil sesekali menimpali. Ketika aku menirukan cara klien itu menyampaikan permintaannya, Arga tertawa sampai harus meletakkan gelas.
+Arga mengangguk, lalu memesan nasi goreng juga. Setelah pelayan pergi, kami kembali membicarakan pekerjaan masing-masing. Arga bercerita singkat tentang rapat yang molor, sementara aku mengeluh soal satu klien yang mengubah permintaan menjelang tenggat. Dia mendengarkan sambil sesekali menimpali. Ketika aku menirukan cara klien itu menyampaikan permintaannya, Arga tertawa sampai harus meletakkan gelas.
 
 “Jangan ketawa. Aku tadi harus menahan muka di depan orangnya.”
 
@@ -96,13 +72,11 @@ Kami sempat membicarakan pekerjaan masing-masing. Arga bercerita singkat tentang
 
 Aku mencubit ringan lengannya. Arga segera menggeser gelas kopinya menjauh dari sikuku.
 
-Kami mulai makan. Arga mengambil sambal dari wadah kecil dan meletakkannya di dekat piringku sebelum aku sempat mencarinya. Aku mencicipi nasi goreng, lalu menambahkan sedikit sambal. Dia kembali makan tanpa mengomentari pilihanku.
+Makanan datang tak lama kemudian. Arga mengambil sambal dari wadah kecil dan meletakkannya di dekat piringku. Aku mencicipi nasi goreng, lalu menambahkan sedikit sambal.
 
-Setelah beberapa suap, pembicaraan kembali ke hari Kamis.
+Sambil makan, Arga bercerita kalau masih ada pekerjaan yang harus dibereskan Kamis pagi. Katanya, pekerjaan itu mungkin bisa dipindah, tetapi dia baru bisa memastikan besok.
 
-“Aku sudah cek jadwal kantor,” kata Arga. “Ada pekerjaan yang harus kubereskan pagi itu. Sepertinya bisa dipindah, tapi besok baru bisa kupastikan.”
-
-“Kalau memang nggak bisa, nggak usah dipaksakan.”
+“Kalau memang nggak bisa, nggak usah dipaksakan,” kataku.
 
 “Aku mau ikut. Tinggal lihat bisa digeser atau tidak.”
 
@@ -138,8 +112,6 @@ Arga menyodorkan tisu. Ada sedikit sambal menempel di jariku. Setelah membersihk
 
 Aku menghabiskan teh yang tinggal sedikit, sementara Arga menyelesaikan kopinya.
 
-***
-
 Kami keluar dari kedai setelah selesai makan. Di depan, Arga memastikan aku sudah membawa helm sebelum berjalan ke kendaraannya.
 
 “Besok aku kabari soal jadwalku,” katanya.
@@ -154,10 +126,8 @@ Setelah sampai rumah, aku memarkir motor dan mematikan mesin. Baru saja helm kul
 
 **Baru. Kamu?**
 
-**Sudah. Makasih sudah nyempetin.**
+**Sudah. Istirahat, ya.**
 
-**Aku juga mau ketemu.**
-
-**Tetap saja.**
+**Kamu juga.**
 
 Aku menyimpan ponsel dan membawa helm masuk.
