@@ -1,19 +1,19 @@
-# Catatan Revisi Penulis
+# Revision Notes — [Judul Novel]
 
-Catatan di sini hanya berlaku untuk judul ini.
+Catatan ini berisi koreksi dan preferensi penulis yang perlu diterapkan lagi pada bab berikutnya. Jangan mengubah komentar satu kali menjadi aturan permanen tanpa alasan.
 
-## Catatan aktif
+## Aturan aktif
 
-Tambahkan setiap koreksi dengan format:
+[Belum ada. Tambahkan setelah penulis menetapkan preferensi atau koreksi yang berlaku ke depan.]
 
-### REV-001 — [Judul singkat]
-**Status:** Aktif / Diterapkan / Tidak berlaku
+Format catatan:
 
-- Masalah atau kesalahan yang ditemukan:
-- Aturan yang harus diterapkan:
-- Bagian/karakter/bab yang terdampak:
-- Pemeriksaan sebelum penulisan berikutnya:
+### [Nomor] — [Judul singkat]
+- **Masalah yang ditemukan:**
+- **Aturan yang harus diterapkan:**
+- **Bagian / tokoh yang terdampak:**
+- **Pemeriksaan untuk bab berikutnya:**
+- **Status:** Aktif / Tidak berlaku
 
 ## Riwayat penerapan
-
-Catat kapan dan pada bab apa suatu catatan sudah diperiksa. Jangan menghapus catatan lama tanpa persetujuan penulis.
+[Catat secara singkat kapan aturan penting sudah diperiksa atau tidak lagi relevan.]
