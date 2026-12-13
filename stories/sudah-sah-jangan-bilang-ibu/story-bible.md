@@ -8,15 +8,18 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 
 - POV orang pertama ("aku"), milik **Tika** dari awal sampai akhir. Isi kepala tokoh lain hanya terbaca lewat ucapan, tindakan, dan benda.
 - Bab 1 dibuka *in medias res* di meja makan. Ibu bertanya, "Kata Bu RT, kamu minta surat nikah?" Buku nikah ada di dalam tas di pangkuan Tika.
-- Panjang minimal 700 kata per bab, ideal 750 sampai 950 kata.
-- Bahasa Indonesia percakapan yang ringan dan mengalir. Hal rumit dijelaskan sederhana. Kata Inggris dipakai sewajarnya, bukan terjemahan harfiah.
-- Terapkan *show, don't tell* secara selektif untuk membangun *theatre of mind*: dalam adegan yang membutuhkan dampak emosional atau suasana, gunakan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret agar pembaca mengalami kejadian bersama Tika. Hindari menyebut emosi atau menerangkan makna yang sudah tampak dari adegan.
-- *Telling* tetap digunakan untuk transisi, ringkasan, dan informasi penghubung yang tidak perlu dijadikan adegan. Jangan memaksakan dramatisasi atau menambahkan detail indrawi tanpa fungsi.
+- **Panjang bab fleksibel.** Sekitar 500 kata adalah patokan minimum praktis, bukan kuota yang harus dipenuhi dengan pengisi. Bab boleh lebih pendek jika memang sudah utuh dan penulis menghendakinya. Bab 1.000 kata atau lebih wajar jika adegan, konflik, atau perkembangan karakter membutuhkannya. Tidak ada batas atas dan tidak ada kewajiban menyamakan panjang setiap bab.
+- Bahasa Indonesia urban sehari-hari yang ringan, alami, dan sesuai hubungan serta situasi. Jangan sekadar mengganti kata baku dengan slang. Hindari dialog terjemahan harfiah, bahasa kaku, frasa generik, pengulangan gagasan, dan pola AI-slop.
+- Dialog harus wajar jika benar-benar diucapkan oleh tokoh tersebut. Perhatikan siapa berbicara kepada siapa, apa yang sudah diketahui, tujuan ucapan, respons lawan bicara, kedekatan, dan tingkat formalitas.
+- Terapkan *show, don't tell* secara selektif untuk membangun *theatre of mind*. Gunakan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret ketika adegan membutuhkan dampak emosional atau suasana. Jangan menamai emosi atau menjelaskan makna yang sudah terlihat.
+- *Telling* tetap digunakan untuk transisi, ringkasan, dan informasi penghubung. Jangan memaksakan dramatisasi, gestur, atau detail indrawi tanpa fungsi.
+- Pertahankan percakapan kecil yang menghidupkan hubungan, karakter, humor, atau suasana. Tidak semua dialog harus menyampaikan informasi atau menggerakkan plot.
+- Komedi romantis adalah rasa utama novel. Komedi lahir dari situasi pernikahan rahasia, tiga versi kebohongan, improvisasi, godaan, kebiasaan pasangan, dan timing dialog, bukan punchline yang dipaksakan. Konflik keluarga menjadi B-plot yang menekan atau mengubah hubungan utama.
+- Hindari narasi laporan, refleksi otomatis, kalimat abstrak, penutup berupa kutipan motivasi, dan pola adegan yang berulang. Akhiri bab sesuai kejadian, bukan karena merasa harus memberi kalimat puitis.
 - Tanpa em dash. Tanpa kutipan atau epigraf pembuka bab.
-- Istilah asing non-baku dicetak miring.
-- Nama lokasi komersial, perusahaan, merek, dan produk dibuat fiktif tetapi realistis, atau disebut generik.
-- Bab 1–5 sudah tayang dan menjadi kanon permanen. Jangan mengubahnya untuk menambal bab berikutnya. Bab 6 dan seterusnya yang belum tayang dapat dibuka kembali sebagai draf revisi. Prompt Estafet dibuat di chat hanya setelah penulis menyetujui bab dan meminta kelanjutan.
-- Komedi romantis adalah rasa utama novel. Komedi lahir dari situasi pernikahan rahasia, tiga versi kebohongan, improvisasi, godaan, kebiasaan pasangan, dan timing dialog, bukan dari merendahkan Ibu atau membuat Tika bodoh. Konflik keluarga menjadi B-plot yang menekan atau mengubah hubungan utama, bukan mengambil alih cerita.
+- Istilah asing non-baku dicetak miring. Nama lokasi komersial, perusahaan, merek, dan produk dibuat fiktif tetapi realistis, atau disebut generik.
+- Format QuarterFull: judul bab **Bab N: Judul**; pesan atau informasi penting dapat dicetak tebal; istilah asing dicetak miring sesuai kebutuhan; jangan gunakan bold-italic; pemisah adegan `***`; satu baris kosong antarparagraf; jangan gunakan blockquote untuk chat.
+- Bab 1–5 sudah tayang dan menjadi kanon permanen. Jangan mengubahnya untuk menambal bab berikutnya. Bab setelahnya mengikuti status persetujuan penulis.
 
 ## B. Daftar Karakter
 
@@ -170,28 +173,3 @@ A-plot harus bergerak melalui kejadian nyata, bukan hanya daftar persiapan:
 - Bu Wati mengaku uang seserahan berasal dari tabungan arisan. Arga memilih percaya karena takut bertanya.
 - Sebelum pengakuan, Arga tinggal bersama Bu Wati.
 
-## E. Protokol Penulisan dan Prompt Estafet
-
-### Pemeriksaan sebelum menulis
-
-- Sebelum menulis bab baru atau merevisi bab lama, baca catatan revisi penulis di `revision-notes.md`.
-- Baca bab-bab terdahulu yang relevan dari repo. Untuk bab baru, periksa seluruh bab yang sudah ada agar tidak mengulang adegan, dialog, narasi, detail, atau fungsi emosional.
-- Periksa akhir bab sebelumnya untuk memastikan kesinambungan waktu, balasan pesan, janji, tindakan, benda, dan batas pengetahuan tokoh.- Masukkan catatan revisi yang relevan ke Prompt Estafet sebagai daftar pemeriksaan wajib sebelum penulisan.
-
-### Aturan Prompt Estafet
-
-Setelah satu bab selesai dan disetujui penulis, Prompt Estafet untuk bab berikutnya dapat ditampilkan di chat jika penulis meminta kelanjutan. Jangan membuat Prompt Estafet sebelum persetujuan.
-
-Isinya selalu berurutan:
-
-1. **Kronologi kumulatif:** ringkasan kejadian dari Bab 1 sampai bab terkini, lengkap dengan penanda hari (H, H+1, dan seterusnya).
-2. **Benih cerita:** benih yang sudah muncul, di bab berapa, dan mana yang belum dibayar.
-3. **Batas pengetahuan POV:** apa yang sudah diketahui, diduga, dan belum diketahui Tika.
-4. **Catatan revisi wajib:** catatan aktif dari `revision-notes.md` yang relevan untuk bab berikutnya.
-5. **Target bab berikutnya:** tujuan adegan, konflik, titik akhir bab, dan rahasia yang belum boleh bocor.
-
-### Penyimpanan naskah
-
-- File bab di repo hanya berisi naskah bab, tanpa Prompt Estafet.
-- Prompt Estafet disampaikan terpisah di chat agar penulis dapat memeriksa dan menggunakannya.
-- Saat pindah sesi chat, gunakan Story Bible, catatan revisi penulis, dan Prompt Estafet terakhir.
