@@ -1,169 +1,211 @@
-# Alur Kerja Penulisan Novel
+# Workflow Penulisan Novel
 
-Panduan lintas judul. Detail genre, format, panjang bab, dan aturan khusus mengikuti README serta Story Bible masing-masing proyek.
+Panduan ini berlaku lintas judul. Setiap judul menggunakan satu siklus kerja untuk **tiga bab sebagai satu batch**. Detail cerita, genre, format, dan batas kanon mengikuti dokumen judul.
 
-## Prinsip utama
+## Prinsip dasar
 
-- Rencanakan tiga bab ke depan sebagai satu rangkaian, tetapi tulis dan setujui satu bab per siklus.
-- Story Bible menyimpan aturan dan fakta dasar cerita. Buku besar kontinuitas mencatat perubahan keadaan cerita setelah bab disetujui; jangan menggandakan isi dokumen tanpa kebutuhan.
-- Baca sumber yang relevan, bukan mengandalkan ingatan atau ringkasan jika naskah aslinya tersedia.
-- Penulis memegang keputusan akhir. Draf belum menjadi kanon sebelum disetujui.
-- Proses harus membantu menyelesaikan novel, bukan menjadi pekerjaan administrasi tersendiri.
+1. Rencanakan tiga bab yang saling terhubung.
+2. Tulis ketiga bab sampai menjadi draf utuh sebelum masuk ke revisi batch.
+3. Revisi logika ketiga bab sebagai satu rangkaian.
+4. Setelah logika stabil, revisi tone dan kualitas penceritaan ketiga bab.
+5. Lakukan finalisasi dengan membaca ketiganya berurutan.
+6. Serahkan batch kepada penulis. Tidak ada bab yang menjadi kanon sebelum persetujuan eksplisit.
 
-## 1. Persiapan dan rencana bergulir
+Jangan mengubah proses ini menjadi siklus satu bab yang selesai total sebelum bab berikutnya ditulis. Bab boleh ditulis satu per satu secara berurutan, tetapi ketiganya harus tersedia sebagai draf sebelum audit logika batch dimulai.
 
-Sebelum menulis:
-1. Baca AI_INSTRUCTIONS, README proyek, Story Bible, catatan revisi, buku besar kontinuitas, dan Prompt Estafet terbaru.
-2. Baca bab terakhir serta bab lama yang relevan dengan adegan, tokoh, relasi, lokasi, benda, atau konflik yang akan digunakan.
-3. Periksa keadaan cerita saat ini: hari/waktu, lokasi, kondisi tokoh, siapa mengetahui apa, janji yang belum dipenuhi, benda penting, dan konflik terbuka.
-4. Susun kerangka tiga bab ke depan. Untuk tiap bab cukup tulis fungsi, pemicu, perubahan utama, dampak pada tokoh/relasi, dan titik akhir.
-5. Tandai ketergantungan antarbab: fakta atau kejadian dari bab mana yang diperlukan oleh bab berikutnya.
-6. Buat rancangan rinci hanya untuk bab yang akan ditulis sekarang. Bab kedua dan ketiga tetap berupa arah sementara dan boleh berubah akibat hasil bab sebelumnya.
-7. Tanyakan kepada penulis hanya hal yang belum jelas dan dapat mengubah arah cerita.
+## Pembagian peran
 
-**Gerbang rencana:** arah tiga bab saling terhubung, pemicu kejadian masuk akal, tidak bertentangan dengan kanon, dan tidak ada keputusan mendasar yang masih menggantung. Minta persetujuan penulis atas arah rencana sebelum menulis bab pertama dalam rangkaian.
+| Peran | Tanggung jawab |
+|---|---|
+| Penulis/pemilik proyek | Menentukan arah, menjawab keputusan mendasar, menilai hasil, dan menyetujui batch. |
+| Editor (ChatGPT) | Membaca sumber, menyusun rencana, mengaudit seluruh batch, menentukan revisi, membuat prompt revisi lengkap, lalu memeriksa hasilnya. Tidak mengedit atau commit naskah. |
+| AI penulis/operator | Menulis draf, menerapkan prompt revisi, menjalankan self-check, dan push hanya file DRAF batch aktif ke `main`. |
 
-## 2. Menulis satu bab
+AI penulis tidak boleh mengubah dokumen kanon atau aturan proyek atas inisiatif sendiri. Editor tidak boleh mengambil alih penulisan atau mengedit file manuskrip. Perubahan pada dokumen workflow hanya dilakukan atas permintaan penulis.
 
-Tulis hanya satu bab dalam satu siklus. Jangan menulis tiga bab sekaligus.
+## Matriks baca: file mana yang perlu dibaca
 
-Saat menulis:
-- Setiap tindakan penting memiliki pemicu atau alasan yang dapat dipahami pembaca.
-- Pertemuan, janji, perjalanan, dan rencana tidak muncul tiba-tiba tanpa pengaturan atau komunikasi sebelumnya.
-- Waktu, lokasi, perpindahan, kondisi fisik, dan urutan tindakan harus masuk akal.
-- Tokoh hanya mengetahui informasi yang sudah diterima atau disimpulkan secara wajar.
-- Pesan memiliki pengirim, penerima, konteks, dan tanggapan yang jelas.
-- Reaksi sesuai hubungan antartokoh dan informasi yang mereka miliki.
-- Pertahankan dialog keseharian yang membangun kedekatan, kebiasaan, perhatian, humor, karakter, atau suasana. Dialog tidak harus selalu memajukan plot.
-- Jangan mengganti percakapan alami dengan ringkasan hanya demi mempersingkat bab.
-- Jangan memaksakan humor, petunjuk, atau pengungkapan besar pada setiap bab.
-- Gunakan *show, don't tell* secara selektif pada adegan yang perlu membangun *theatre of mind*: biarkan tindakan, gestur, detail indrawi, dialog, dan reaksi konkret membantu pembaca membayangkan serta merasakan kejadian.
-- Hindari menyebut emosi atau menjelaskan maksud adegan jika tindakan dan konteks sudah menyampaikannya. Namun, gunakan *telling* untuk transisi, ringkasan, dan informasi yang tidak perlu didramatisasi.
-- Jangan mengubah semua kalimat menjadi adegan atau menambahkan detail indrawi tanpa fungsi. Tujuannya pengalaman pembaca, bukan memperpanjang prosa.
-- Bahasa mengikuti suara tokoh, hubungan, situasi, dan medium. Hindari bahasa kaku, slang tempelan, frasa generik, dan pola AI-slop.
-- Jaga kesetiaan pada genre proyek. Konflik dan informasi plot tidak boleh terus-menerus mengambil alih unsur utama genre.
-- Variasikan ritme dan fungsi adegan. Jangan memakai pola pembukaan, percakapan, refleksi, dan penutup yang sama di setiap bab.
-- Jangan menambahkan renungan atau kalimat puitis sebagai penutup otomatis. Pilih akhir yang paling kuat berdasarkan kejadian konkret bab tersebut.
+### Wajib setiap kali memulai batch atau tahap baru
+- `AI_INSTRUCTIONS.md`
+- `docs/WORKFLOW.md`
+- README judul
+- Story Bible judul
+- Catatan revisi penulis
+- Buku besar kontinuitas
+- Panduan editorial/gaya judul, jika tersedia
+- Prompt Estafet/keputusan terbaru dari penulis dalam percakapan
 
-Selesaikan draf bab sebelum memoles kalimat satu per satu, kecuali ada masalah logika yang menghambat kelanjutan.
+Baca isi file, bukan hanya judul, daftar isi, atau ringkasan. Jika dokumen berubah sejak tahap sebelumnya, baca versi terbarunya. Jika isi terpotong, ambil sisanya.
 
-## 3. Audit setelah draf
+### Wajib untuk perencanaan dan penulisan batch
+- Outline atau rencana cerita yang berlaku.
+- Blueprint ketiga bab yang sedang dikerjakan.
+- Semua bab dalam batch sebelumnya.
+- Bab terdahulu yang relevan dengan tokoh, relasi, lokasi, benda, janji, konflik, atau petunjuk yang digunakan.
+- Untuk pemeriksaan pengulangan, cari kemunculan terdahulu pada seluruh manuskrip yang sudah disetujui; jangan mengandalkan ingatan.
 
-Audit dilakukan dalam dua fokus yang berbeda. Keduanya boleh disampaikan dalam satu laporan agar proses tidak berputar.
+### Wajib untuk audit tone
+- Panduan editorial/gaya judul.
+- Ketiga bab dalam batch secara utuh.
+- Tiga bab sebelumnya secara utuh.
+- Bab lebih lama yang menjadi acuan adegan, relasi, suara tokoh, atau pola bahasa yang sedang diperiksa.
+- Jika belum ada panduan gaya yang tervalidasi, baca seluruh bab yang sudah disetujui untuk membangun baseline sebelum membuat panduan tersebut.
 
-### A. Pemeriksaan fakta dan kontinuitas
+### Wajib untuk finalisasi
+- Ketiga bab hasil revisi secara utuh dan berurutan.
+- Versi sebelum revisi untuk membandingkan perubahan.
+- Story Bible, catatan revisi, continuity, dan format publikasi.
+- Periksa ulang semua bagian yang berubah serta bagian di sekitarnya. Jangan hanya memeriksa daftar kalimat yang sebelumnya ditandai.
 
-Ini pemeriksaan wajib:
-- Sebab-akibat dan motivasi tindakan.
-- Kronologi, waktu, lokasi, perjalanan, dan perpindahan.
-- Komunikasi, janji, serta urutan pesan dan balasan.
-- Batas pengetahuan setiap tokoh.
-- Konsistensi karakter, relasi, benda, kondisi, dan fakta kanon.
-- Pengulangan adegan, dialog, detail, atau fungsi emosional dari bab sebelumnya.
-- Kepatuhan pada catatan revisi penulis.
+### Rujukan bahasa eksternal
+Gunakan `bahasa-skills` sebagai rujukan penyuntingan bahasa Indonesia dan pola AI-slop, bukan sebagai pengganti pembacaan naskah:
+- Penyuntingan: https://github.com/alvinindra/bahasa-skills/blob/main/skills/bahasa-inti/references/penyuntingan.md
+- Frasa dan pola: https://github.com/alvinindra/bahasa-skills/blob/main/skills/bahasa-inti/references/frasa-terlarang.md
 
-Untuk setiap temuan, tunjukkan lokasi naskah, fakta pembanding, dan alasan mengapa hal itu bermasalah. Jangan menyatakan ada kesalahan jika sumbernya tidak mendukung kesimpulan tersebut.
+Baca kedua rujukan tersebut saat menyusun atau memperbarui panduan editorial dan saat tahap revisi tone/finalisasi. Terapkan secara selektif untuk fiksi. Jangan menyalin larangan secara mekanis; konteks, suara tokoh, dan genre tetap menentukan.
 
-### B. Penilaian kualitas cerita
+## Tahap 0 — Persiapan sumber dan rencana batch
 
-Lakukan secara terarah, bukan dengan kewajiban mencari-cari kekurangan:
-- Apakah adegan terasa hidup dan punya fungsi emosional?
-- Apakah dialog terdengar alami dan suara tokoh tetap berbeda?
-- Apakah narasi, dialog, dan transisi tersambung dengan jelas?
-- Apakah adegan penting memberi pengalaman konkret kepada pembaca, bukan hanya memberitahu emosi atau maknanya?
-- Apakah ada kalimat yang menjelaskan ulang sesuatu yang sudah terlihat dari tindakan, gestur, atau dialog?
-- Apakah tempo, humor, suasana, pembukaan, dan penutup bekerja?
-- Apakah ada pengulangan atau penjelasan berlebihan yang benar-benar mengganggu?
-- Apakah unsur genre yang dijanjikan benar-benar hadir dalam adegan, atau hanya tertulis sebagai label proyek?
-- Apakah humor, romansa, ketegangan, atau unsur genre lainnya muncul secara organik dan seimbang sesuai kebutuhan bab?
-- Apakah nada narasi sesuai dengan suara dan genre, bukan terlalu puitis, abstrak, datar, atau monoton?
-- Apakah bab terasa seperti rangkaian kejadian yang hidup, bukan laporan kegiatan atau daftar administrasi?
+1. Baca sumber wajib sesuai matriks baca.
+2. Pastikan status bab: kanon, draf, dibuka kembali, atau ditolak. Jangan mencampur status.
+3. Periksa keadaan cerita terakhir: waktu, lokasi, kondisi tokoh, pengetahuan tiap tokoh, janji, benda, petunjuk, dan konflik terbuka.
+4. Buat rencana tiga bab. Setiap bab harus memiliki:
+   - fungsi dalam cerita;
+   - pemicu dan sebab kejadian;
+   - adegan utama dan perubahan yang terjadi;
+   - perkembangan A-plot dan B-plot;
+   - dampak terhadap karakter/relasi;
+   - informasi yang boleh dan belum boleh diketahui;
+   - kaitan dengan bab sebelum dan sesudahnya;
+   - titik akhir yang mendorong kelanjutan.
+5. Tunjukkan ketergantungan antarbab dan risiko logika sejak awal.
+6. Tandai fakta yang belum jelas. Tanyakan hanya jika jawabannya dapat mengubah struktur atau motivasi.
+7. Minta persetujuan penulis atas arah batch sebelum penulisan.
 
-Jangan mengubah bahasa hanya karena pemeriksa lebih menyukai alternatif lain. Jangan menghapus dialog keseharian hanya karena tidak membawa informasi baru.
+**Gerbang 0:** tiga bab punya arah yang jelas, saling terhubung, tidak melanggar kanon, dan tidak bergantung pada fakta yang belum diputuskan.
 
-### Kategori temuan
+## Tahap 1 — Menulis tiga draf
 
-Pisahkan:
-- **Kesalahan nyata:** bertentangan dengan kanon, logika, fakta, atau konteks.
-- **Kelemahan berdampak:** mengurangi kejelasan, kekuatan adegan, karakter, atau pengalaman pembaca.
-- **Preferensi gaya:** alternatif yang sifatnya pilihan, bukan koreksi wajib.
+1. Tulis Bab A, Bab B, lalu Bab C secara berurutan berdasarkan rencana yang disetujui.
+2. Setelah setiap bab ditulis, lakukan pemeriksaan lokal minimum untuk mencegah kesalahan fatal yang akan merusak bab berikutnya. Ini bukan tahap pemolesan.
+3. Jangan mengunci Bab A sebagai kanon atau menyelesaikan pemolesannya sebelum Bab B dan C tersedia.
+4. Pertahankan detail kecil, dialog keseharian, humor, dan interaksi relasi yang membuat adegan hidup. Jangan memangkasnya hanya karena tidak membawa informasi plot.
+5. Jangan memaksakan semua unsur genre ke setiap bab. Nilai fungsi batch secara keseluruhan.
+6. Simpan ketiganya sebagai DRAF. AI penulis hanya mengubah file DRAF batch aktif dan melakukan satu commit untuk penyerahan draf bila memungkinkan.
 
-Format, ejaan, dan mekanik dapat diperiksa dengan daftar singkat. Jangan menjadikan "bahasa" atau "ritme" alasan umum untuk menulis ulang bab.
+**Gerbang 1:** ketiga bab utuh, dapat dibaca berurutan, dan memiliki awal, perkembangan, serta titik akhir yang jelas. Draf belum harus sempurna secara bahasa.
 
-## 4. Revisi terarah
+## Tahap 2 — Revisi logika dan kontinuitas batch
 
-- Kumpulkan temuan sebelum mengubah naskah.
-- Dahulukan kesalahan nyata, lalu kelemahan yang berdampak. Preferensi gaya tidak wajib diikuti.
-- Untuk setiap usulan, tampilkan bagian asli, alasan perubahan, dan pengganti yang sesedikit mungkin.
-- Ubah hanya bagian yang terkait dengan temuan. Jangan menulis ulang seluruh bab jika masalahnya lokal.
-- Pertahankan bagian yang sudah bekerja. Perubahan di luar daftar temuan harus punya alasan yang jelas.
-- Batasi maksimal dua putaran revisi terarah. Jika masih ada perbedaan selera atau masalah kecil setelah itu, jelaskan kepada penulis dan biarkan penulis memutuskan.
-- Setelah revisi, bandingkan perubahan dengan draf sebelumnya. Pastikan tidak ada perubahan sampingan yang tidak diminta.
-- Jika perubahan memengaruhi bab lain, periksa bagian terkait saja.
+Editor membaca ketiga bab dari awal sampai akhir sebagai satu cerita, lalu membandingkannya dengan sumber kanon.
 
-## 5. Pemeriksa independen (opsional)
+Audit wajib:
+- sebab-akibat, motivasi, keputusan, dan konsekuensi;
+- kronologi, tanggal/hari, jam, jarak, lokasi, perjalanan, dan blocking;
+- siapa menghubungi siapa, kapan, lewat media apa, dan apa responsnya;
+- janji, rencana, izin, dan pertemuan yang harus disiapkan di adegan sebelumnya;
+- batas pengetahuan dan asumsi setiap tokoh;
+- konsistensi karakter, hubungan, sapaan, pekerjaan, kondisi fisik, dan kebiasaan;
+- benda, dokumen, uang, tempat, dan petunjuk yang berpindah atau digunakan;
+- rahasia dan batas spoiler;
+- hubungan sebab-akibat antaradegan dan antarbab;
+- pengulangan kejadian, fungsi adegan, informasi, atau konflik dari bab lama;
+- keseimbangan fungsi A-plot/B-plot sesuai genre;
+- kepatuhan pada keputusan dan catatan revisi penulis.
 
-Gunakan AI kedua hanya jika ada masalah struktural, temuan yang meragukan, atau penulis meminta pemeriksaan tambahan. Tidak perlu digunakan rutin pada setiap bab.
+Setiap temuan harus menyebut: lokasi, kutipan/kejadian, sumber pembanding, alasan, dampak pada pembaca/cerita, dan tindakan yang diperlukan. Pisahkan kesalahan fakta, lubang logika, risiko kontinuitas, dan pilihan kreatif.
 
-Agar pemeriksaan berguna:
-1. Berikan Story Bible, bagian buku besar kontinuitas yang relevan, naskah terkait, dan batas spoiler.
-2. Minta pemeriksaan atas pertanyaan tertentu, bukan kritik umum atau penulisan ulang.
-3. Minta setiap temuan menyebut kutipan/lokasi, sumber pembanding, alasan, dan dampaknya.
-4. Izinkan pemeriksa menyatakan tidak ada temuan. Jangan memaksanya selalu menemukan kesalahan.
-5. Verifikasi setiap temuan terhadap naskah dan kanon. AI kedua bukan sumber kebenaran dan bukan pemegang keputusan.
+Editor membuat **satu prompt revisi logika lengkap** untuk seluruh batch. AI penulis menerapkannya pada ketiga draf, lalu melaporkan perubahan dan commit. Editor memeriksa kembali ketiga bab utuh, bukan hanya baris yang diubah.
 
-Jika kemampuan pemeriksa belum teruji, uji dahulu dengan contoh terpisah yang memuat kesalahan yang sudah diketahui. Jangan menyisipkan kesalahan uji ke naskah utama.
+**Gerbang 2:** tidak ada kesalahan logika/kontinuitas berdampak besar yang belum diselesaikan. Jika revisi mengubah struktur atau sebab-akibat, audit ulang bagian yang terdampak di seluruh batch.
 
-## 6. Persetujuan dan pembaruan kontinuitas
+## Tahap 3 — Revisi tone dan kualitas penceritaan batch
 
-Setelah audit dan revisi:
-1. Serahkan satu bab berstatus DRAFT, dengan ringkasan singkat masalah yang sudah diperbaiki dan hal yang masih perlu keputusan.
-2. Minta penulis memilih revisi atau persetujuan. Jangan menulis bab berikutnya atau membuat Prompt Estafet baru sebelum bab ini disetujui dan penulis meminta kelanjutan.
-3. Setelah persetujuan eksplisit, tetapkan bab sebagai APPROVED/CANON sesuai aturan proyek.
-4. Perbarui buku besar kontinuitas hanya dengan fakta baru atau perubahan keadaan yang benar-benar terjadi. Jangan masukkan isi bab yang belum disetujui.
-5. Perbarui Story Bible hanya jika ada perubahan pada aturan dasar, karakter, premis, atau fakta jangka panjang. Jangan gunakan Story Bible sebagai catatan harian setiap adegan.
+Tahap ini baru dimulai setelah Gerbang 2 lolos.
 
-## 7. Buku besar kontinuitas
+Editor membaca seluruh batch untuk menilai:
+- suara narasi dan konsistensinya dengan bab acuan;
+- dialog: kewajaran lisan, ritme, respons, subteks, sapaan, dan perbedaan suara tokoh;
+- diksi dan ragam bahasa sesuai hubungan, usia, situasi, medium, dan latar;
+- apakah dialog terdengar seperti percakapan yang benar-benar akan terjadi, bukan terjemahan harfiah atau pertukaran kalimat yang dibuat untuk menyampaikan informasi;
+- chemistry, keintiman, humor, dan unsur genre;
+- proporsi narasi, dialog, tindakan, dan ringkasan;
+- ritme, variasi adegan, pembukaan, transisi, serta penutup;
+- kalimat generik, abstrak, repetitif, terlalu menjelaskan, terlalu puitis, atau terasa seperti laporan;
+- pola AI-slop dan pola pengganti setelah penghapusan;
+- apakah adegan memberi pengalaman kepada pembaca, bukan hanya melaporkan apa yang terjadi.
 
-Gunakan satu buku besar ringkas sebagai catatan keadaan cerita yang bergerak. Jangan membuat register terpisah untuk setiap kategori jika satu tabel sudah cukup.
+Jangan menilai tone dari satu kalimat yang dilepaskan dari konteks. Baca paragraf sebelum dan sesudahnya, adegan penuh, relasi tokoh, dan contoh suara dari bab acuan. Jangan mengganti kalimat hanya karena ada alternatif yang terdengar lebih baku atau lebih santai. Jangan menerjemahkan struktur bahasa lain secara harfiah. Jangan memaksakan slang atau membuat semua tokoh berbicara dengan ragam yang sama.
 
-Catat hanya hal yang akan berguna untuk penulisan berikutnya:
-- Bab dan urutan waktu.
-- Lokasi dan tokoh yang hadir.
-- Peristiwa/perubahan keadaan yang benar-benar terjadi.
-- Apa yang diketahui atau belum diketahui tokoh penting.
-- Janji, benda, konflik, atau petunjuk yang masih perlu ditindaklanjuti.
-- Status: DRAFT atau CANON.
+Untuk setiap perubahan penting, editor menjelaskan masalah kontekstual dan arah perbaikannya. Jika memberi contoh kalimat, contoh harus diuji terhadap konteks adegan dan suara tokoh; jangan memberi contoh spekulatif hanya untuk mengisi prompt.
 
-Story Bible tetap menjadi sumber utama untuk fakta dasar dan rahasia besar. Jika ada perbedaan, jangan menebak: tandai konflik dan minta keputusan penulis. Jangan memperlakukan isi draf sebagai kanon.
+Editor membuat **satu prompt revisi tone lengkap** untuk seluruh batch. AI penulis menerapkannya, lalu editor membaca ulang ketiga bab secara utuh dan memeriksa apakah revisi justru menimbulkan masalah baru.
 
-## 8. Audit alur berkala
+**Gerbang 3:** ketiga bab terasa berasal dari novel yang sama, suara tokoh konsisten, bahasa alami, dan unsur genre benar-benar hadir sesuai kebutuhan cerita.
 
-Setiap lima bab yang disetujui, lakukan satu pemeriksaan lebih luas terhadap:
-- Perkembangan konflik utama dan relasi.
-- Janji cerita dan petunjuk yang sudah ditanam atau dibayar.
-- Pergerakan rahasia dan batas pengetahuan tokoh.
-- Pengulangan fungsi adegan atau pola dialog.
-- Arah menuju akhir cerita dan kebutuhan penyesuaian rencana tiga bab ke depan.
+## Tahap 4 — Finalisasi batch
 
-Audit berkala bukan alasan untuk menulis ulang bab lama yang sudah tayang. Perbaiki kesinambungan melalui bab berikutnya kecuali penulis secara khusus meminta perubahan.
+Finalisasi bukan penulisan ulang. Ini pemeriksaan terakhir terhadap ketiga bab yang sudah stabil.
 
-## Aturan agar proses tidak berputar
+Periksa:
+- kelancaran membaca dari Bab A ke B ke C;
+- transisi waktu, lokasi, dan emosi;
+- konsistensi detail setelah revisi;
+- pengulangan kata/frasa/gestur/dialog yang mengganggu;
+- ejaan, tanda baca, sapaan, kapitalisasi, istilah asing, dan format publikasi;
+- judul dan penomoran bab;
+- pesan, catatan, atau informasi yang harus diformat khusus;
+- tidak ada komentar editor, prompt, placeholder, atau jejak percakapan AI di naskah;
+- tidak ada perubahan di luar cakupan revisi yang tidak disengaja.
 
-- Jangan menambah tahap atau dokumen jika kebutuhan sudah tercakup.
-- Jangan mengulang audit penuh hanya karena satu koreksi kecil.
-- Jangan melakukan revisi tanpa menyebut masalah yang diperbaiki.
-- Jangan mengutamakan keringkasan dengan mengorbankan dialog dan detail yang menghidupkan cerita.
-- Jangan memaksakan rencana tiga bab jika satu keputusan besar belum jelas.
-- Catat efisiensi proses: jumlah putaran revisi, temuan yang benar-benar diterima, kesalahan kontinuitas yang lolos, dan penilaian penulis atas hasilnya. Sesuaikan metode berdasarkan pengalaman nyata.
+AI penulis menerapkan satu daftar finalisasi dan menyerahkan ketiga file. Editor membandingkan versi sebelum/sesudah, membaca ketiganya sekali lagi secara utuh, dan melaporkan sisa masalah yang benar-benar perlu keputusan penulis.
 
-## Siklus proyek dan status
+**Gerbang 4:** batch siap dinilai penulis. Jangan menyebutnya final atau kanon sebelum persetujuan penulis.
 
-Tahap besar proyek tetap meliputi premis, konsep, karakter, dunia, outline, pemeriksaan outline, blueprint, penulisan, pembaruan kontinuitas, dan audit. Metode di atas mengatur pelaksanaan penulisan, bukan menggantikan perencanaan keseluruhan.
+## Tahap 5 — Persetujuan dan pembaruan kanon
 
-Gunakan label:
-- PROPOSED: usulan, belum disetujui.
-- DRAFT: sedang dikembangkan.
-- APPROVED: disetujui penulis.
-- CANON: fakta/kejadian yang sudah berlaku dalam cerita.
-- DEPRECATED: digantikan keputusan baru, tetapi riwayatnya tidak dihapus.
+1. Serahkan tiga bab dan ringkasan perubahan yang singkat.
+2. Penulis menyetujui, meminta revisi tambahan, atau menolak arah batch.
+3. Jika belum disetujui, tetap DRAF. Jangan membuat batch berikutnya.
+4. Setelah disetujui secara eksplisit:
+   - tandai status sesuai konvensi proyek;
+   - perbarui continuity dengan perubahan keadaan yang benar-benar terjadi;
+   - perbarui Story Bible hanya jika fakta dasar, karakter, aturan, atau rahasia jangka panjang berubah;
+   - perbarui catatan revisi hanya atas arahan penulis atau untuk mencatat aturan baru yang telah disepakati;
+   - siapkan rencana batch berikutnya jika penulis meminta.
+
+## Standar temuan dan prompt revisi
+
+Temuan harus berurutan berdasarkan dampak:
+1. Kesalahan kanon/fakta.
+2. Lubang sebab-akibat dan logika adegan.
+3. Masalah karakter, motivasi, relasi, atau batas pengetahuan.
+4. Masalah genre, tone, dan pengalaman pembaca.
+5. Masalah bahasa, repetisi, dan format.
+
+Setiap temuan berisi lokasi/kutipan, masalah, alasan, dampak, dan arah revisi. Bedakan:
+- **Wajib:** salah atau merusak pemahaman/cerita.
+- **Perlu diperbaiki:** mengurangi kualitas secara nyata.
+- **Opsional:** pilihan gaya; jangan diperlakukan sebagai kesalahan.
+
+Prompt revisi harus:
+- menyebut versi/commit dasar yang tepat;
+- mencakup seluruh temuan tahap itu dalam satu instruksi;
+- menjelaskan apa yang harus dipertahankan;
+- membatasi file yang boleh diubah;
+- melarang penambahan fakta/adegan tanpa dasar;
+- meminta self-check dan laporan perubahan;
+- tidak mencampur revisi logika, tone, dan finalisasi dalam satu tahap.
+
+Jangan memberi prompt parsial lalu menyusul dengan daftar tambahan yang seharusnya sudah ditemukan pada audit pertama.
+
+## Aturan efisiensi dan kegagalan
+
+- Jangan membaca ulang semua dokumen tanpa alasan jika versi dan isinya tidak berubah; tetapi pastikan versi terbaru dan baca ulang seluruh dokumen wajib saat memulai batch baru.
+- Jangan mengklaim telah membaca file yang hanya muncul di daftar atau cuplikan.
+- Jangan menyimpulkan tone hanya dari panduan; bandingkan dengan teks bab yang benar-benar disetujui.
+- Jangan memaksa AI mencari kesalahan jika memang tidak ada.
+- Jangan membatasi revisi dengan angka putaran yang kaku. Ulangi tahap yang sama jika gerbang belum lolos, tetapi setiap putaran harus punya alasan dan daftar masalah yang jelas.
+- Jangan melanjutkan ke tahap berikutnya jika gerbang sebelumnya gagal.
+- Jangan membuat dokumen, register, atau checklist baru jika informasi sudah jelas tersimpan di sumber yang ada.
+- Jika file terlalu panjang untuk diambil sekaligus, ambil dalam beberapa bagian dan pastikan rentang lengkap sebelum mengaku sudah membaca semuanya.
