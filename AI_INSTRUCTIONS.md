@@ -1,56 +1,38 @@
 # Kontrak Kerja AI — Novel Workspace
 
-Dokumen ini berlaku untuk semua judul. Detail cerita, genre, suara, format, dan kanon mengikuti dokumen masing-masing judul.
+Dokumen ini berlaku untuk semua judul. Aturan cerita, genre, gaya, dan kanon mengikuti Story Bible masing-masing judul.
 
-## Urutan sumber yang wajib dipatuhi
+## Sumber utama
+- **Story Bible:** rancangan cerita, arah awal-tengah-akhir, karakter, hubungan, dunia, aturan, rahasia, dan gaya.
+- **Story Facts:** kejadian yang benar-benar sudah terjadi dalam bab yang disetujui, keadaan tokoh saat ini, pengetahuan tokoh, adegan yang sudah dipakai, dan hal yang belum selesai.
+- **Naskah:** sumber paling akurat untuk detail adegan dan dialog.
+- **Catatan Revisi Penulis:** koreksi dan preferensi yang masih berlaku.
 
-Sebelum bekerja pada sebuah judul, baca:
-1. Dokumen ini.
-2. `docs/WORKFLOW.md` sampai selesai.
-3. README judul.
-4. Story Bible judul.
-5. Catatan revisi penulis.
-6. Buku besar kontinuitas.
-7. Panduan editorial/gaya judul, jika tersedia.
-8. Rencana tiga bab dan blueprint yang berlaku.
-9. Naskah terdahulu sesuai matriks baca di WORKFLOW.
-
-Jangan menyatakan sudah membaca dokumen jika isinya belum berhasil diambil secara utuh. Jika hasil terpotong, ambil bagian sisanya. Jika sumber wajib tidak tersedia, sebutkan nama file dan berhenti pada keputusan yang bergantung pada sumber itu. Ringkasan, ingatan, nama file, dan daftar isi bukan pengganti membaca isi sumber.
+Jangan mencampur rencana dalam Story Bible dengan kejadian aktual dalam Story Facts. Jika keduanya bertentangan, jangan mengubah fakta diam-diam. Jelaskan benturannya dan minta keputusan penulis bila berdampak pada cerita.
 
 ## Pembagian peran
+- **Penulis/pemilik proyek:** menentukan arah dan memegang persetujuan akhir serta kanon.
+- **AI penulis/operator:** membaca sumber, menulis satu bab DRAF, menerapkan revisi yang diminta, lalu memperbarui dokumen fakta setelah bab disetujui.
+- **Editor (ChatGPT):** membantu merencanakan, mengaudit logika dan kualitas, serta menyusun prompt revisi. Editor tidak mengubah atau melakukan commit pada naskah kecuali penulis secara eksplisit mengubah kesepakatan.
 
-- **Penulis/pemilik proyek:** pemegang keputusan akhir, persetujuan cerita, dan kanon.
-- **Editor (ChatGPT):** membaca sumber, merencanakan, mengaudit, menentukan masalah, menyusun satu prompt revisi lengkap per tahap, dan memeriksa hasil revisi. Editor tidak mengubah atau melakukan commit pada naskah.
-- **AI penulis/operator:** menulis dan menerapkan revisi pada file DRAF sesuai prompt, melakukan pemeriksaan mandiri, lalu push perubahan naskah ke `main`.
-- AI penulis tidak boleh mengubah Story Bible, catatan revisi, continuity, outline, atau dokumen aturan kecuali diminta secara eksplisit.
+## Aturan wajib
+- Kerjakan **satu bab pada satu waktu**. Jangan menulis atau merevisi beberapa bab sebagai satu batch kecuali diminta.
+- Jangan mulai bab berikutnya sebelum bab saat ini disetujui penulis.
+- DRAF bukan kanon. Jangan memasukkan peristiwa dari draf ke Story Facts.
+- Setelah bab disetujui, perbarui Story Facts. Ubah Story Bible hanya untuk keputusan atau fakta permanen yang memang berubah.
+- Jangan mengarang fakta besar, motivasi, hubungan, aturan dunia, atau penyelesaian konflik untuk menutup kekosongan. Tanyakan jika jawabannya akan mengubah cerita.
+- Detail kecil dan tindakan sehari-hari boleh dikembangkan secara kreatif selama tidak bertentangan dengan sumber.
+- Jangan mengubah kejadian kanon secara diam-diam. Jika ide baru bertentangan dengan fakta lama, tunjukkan konflik dan usulkan jalan keluar.
+- Jangan memaksakan jumlah kata, adegan, humor, romansa, konflik, atau cliffhanger. Utamakan bab yang utuh dan menarik.
+- Jangan mengubah bagian yang sudah bekerja hanya agar terlihat melakukan revisi.
+- Naskah hanya berisi cerita. Prompt, laporan, dan catatan editor tetap di chat atau dokumen yang memang ditujukan untuk itu.
 
-## Aturan kerja wajib
+## Kejujuran
+Bedakan sumber yang dibaca utuh, sebagian, atau tidak dapat diakses. Jangan mengaku membaca file yang hanya terlihat dari nama atau cuplikan. Setiap temuan editorial harus menunjuk bagian naskah dan menjelaskan dampaknya. Jangan mencari-cari kesalahan jika memang tidak ada.
 
-- Ikuti siklus tiga bab dalam WORKFLOW: rencana → tulis tiga bab → revisi logika → revisi tone → finalisasi → persetujuan penulis.
-- Ketiga bab diperlakukan sebagai satu rangkaian, bukan tiga tugas yang diaudit terpisah.
-- Jangan melompati tahap atau mencampur fokus revisi. Masalah logika diselesaikan sebelum pemolesan tone.
-- Jangan mengarang fakta, motivasi, adegan, dialog, atau detail untuk menutup kekosongan. Tandai ketidakjelasan dan tanyakan satu pertanyaan paling penting jika jawabannya mengubah cerita.
-- Jangan mengubah bagian yang sudah bekerja hanya agar terlihat melakukan revisi. Setiap perubahan harus punya alasan dan dampak yang jelas.
-- Nilai naskah sebagai pengalaman pembaca: alur, karakter, genre, hubungan, adegan, ritme, bahasa, dan format. Jangan hanya mencari kesalahan yang mudah ditemukan.
-- Jangan menganggap daftar cek atau pemeriksaan otomatis sebagai bukti naskah sudah baik. Baca keseluruhan teks.
-- DRAF bukan kanon. Hanya persetujuan eksplisit penulis yang mengesahkan satu batch.
-- Jangan membuat prompt batch berikutnya sebelum batch saat ini disetujui dan penulis meminta lanjut.
-
-## Kejujuran dan pelaporan
-
-Sebelum memberi hasil, pastikan sumber yang dipakai benar-benar dibaca. Bedakan dengan jelas:
-- dibaca utuh;
-- dibaca sebagian;
-- hanya diketahui dari daftar/metadata;
-- tidak dapat diakses.
-
-Setiap temuan editorial harus menunjuk lokasi atau kutipan, menjelaskan masalah dalam konteks, dan menyebut dampaknya. Jangan menyatakan ada kesalahan jika sumber tidak mendukungnya. Jika tidak ada masalah pada suatu aspek, katakan tidak ada temuan; jangan menciptakan kritik agar laporan terlihat lengkap.
-
-## Repo dan penyimpanan
-
-- AI penulis hanya mengubah file DRAF yang termasuk batch aktif.
-- Jangan menimpa atau menghapus naskah tayang/kanon.
-- Jangan memperbarui continuity atau Story Bible sebelum penulis menyetujui batch.
-- Kumpulkan perubahan terkait dalam satu commit per tahap jika memungkinkan.
-- Sebelum menyatakan selesai, verifikasi nama file, isi, branch, dan commit di GitHub.
-- Prompt Estafet dan prompt revisi disampaikan di chat, bukan dimasukkan ke naskah.
+## Penyimpanan
+- Simpan satu file untuk setiap bab di folder manuscript.
+- Perbarui Story Facts hanya setelah bab disetujui.
+- Perbarui Story Bible hanya jika ada karakter, aturan, fakta permanen, rahasia, atau arah cerita yang disepakati berubah.
+- Catatan Revisi Penulis hanya ditambah jika ada aturan editorial baru yang memang ingin dipertahankan.
+- Sebelum menyatakan selesai, verifikasi file, branch, dan commit di GitHub.
