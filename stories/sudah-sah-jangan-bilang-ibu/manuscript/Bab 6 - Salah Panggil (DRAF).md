@@ -82,17 +82,17 @@ Aku meletakkan tas di kursi sebelah. “Ayah tadi cuma minta aku datang lebih pa
 
 “Ada, tapi bisa kuatur. Aku kabari kantor besok.”
 
-Aku mengaduk teh yang baru datang. “Aku belum tahu Ibu bakal datang jam berapa. Kalau beliau lihat kita terlalu dekat, nanti malah curiga.”
+Aku mengaduk teh yang baru datang. “Aku belum tahu Ibu bakal datang jam berapa. Aku cuma takut salah panggil kalau kita terlalu nyaman.”
 
 Arga menatapku. “Kita datang ke rumah sakit. Masa harus jalan dengan jarak dua meter?”
 
-“Bukan begitu.”
+“Bukan soal jarak.”
 
-“Terus bagaimana? Aku harus pura-pura baru kenal?”
+“Terus?”
 
-“Jangan berlebihan. Di depan Ibu, biasa saja.”
+“Jangan panggil aku istri di depan Ibu.”
 
-“Definisi biasa saja menurut kamu itu yang mana?”
+“Kalau begitu, aku akan bersikap seperti calon suami yang sopan.”
 
 Aku menunjuknya dengan sendok kecil. “Jangan mulai.”
 
@@ -120,7 +120,7 @@ Arga melihat sekeliling. Dua orang di meja dekat jendela sibuk dengan laptop mas
 
 Aku menendang pelan ujung sepatunya di bawah meja. Dia malah tertawa lagi.
 
-Kami membahas rencana hari Kamis. Aku akan datang lebih dulu, sementara Arga menyusul setelah memastikan urusan pekerjaannya selesai. Kalau Ibu datang, kami tidak perlu membuat alasan aneh. Arga memang calon menantu yang sedang mendampingi keluarga calon istrinya. Hanya Ayah yang tahu bahwa cerita itu sudah terlambat beberapa hari.
+Kami membahas rencana hari Kamis. Aku akan berangkat dari rumah Ibu, sementara Arga berangkat dari rumahnya. Kami sepakat bertemu di lobi rumah sakit sebelum Ayah masuk ruang operasi. Arga akan mengatur pekerjaannya supaya bisa datang pagi. Kalau Ibu datang, dia memang calon menantu yang sedang mendampingi keluarga calon istrinya. Hanya Ayah yang tahu bahwa cerita itu sudah terlambat beberapa hari.
 
 “Kalau Ibu tanya kenapa kamu datang, bilang saja kamu mau menemani,” kataku.
 
@@ -172,7 +172,7 @@ Arga menunggu sampai aku menyalakan motor. Baru setelah aku mengangguk, dia berj
 
 Ponselku berbunyi saat aku berhenti di lampu merah pertama.
 
-**Tehnya tadi jangan lupa dibayar. Aku traktir, tapi bukan berarti gratis.**
+**Tehmu tadi sudah kubayar. Jangan bilang ke siapa-siapa, nanti dikira aku royal.**
 
 Aku tertawa sendiri di balik helm.
 
