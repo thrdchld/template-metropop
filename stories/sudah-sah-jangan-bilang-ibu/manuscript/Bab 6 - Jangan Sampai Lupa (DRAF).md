@@ -124,6 +124,14 @@ Arga mengambil sambal dengan sendok kecil. “Berarti kamu sudah hafal.”
 
 “Sayangnya.”
 
+Aku baru hendak mengambil perkedel di piring kecil ketika Arga lebih dulu mengambilnya. Tanganku berhenti di udara.
+
+“Itu punyaku,” kataku.
+
+Arga melihat perkedel di tangannya, lalu membelahnya menjadi dua. “Sekarang setengah punyamu.”
+
+“Enak saja.” Aku mengambil bagian yang lebih besar sebelum dia sempat protes.
+
 Kami makan beberapa saat tanpa membicarakan rumah sakit. Arga bercerita singkat tentang pekerjaannya, sementara aku mengeluhkan satu surel klien yang masuk menjelang jam pulang. Dia mendengarkan sambil sesekali menanggapi, tidak buru-buru mengubah obrolan menjadi daftar hal yang harus kuselesaikan.
 
 Setelah mangkukku hampir kosong, Arga kembali bertanya.
