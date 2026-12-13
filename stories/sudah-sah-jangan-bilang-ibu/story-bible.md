@@ -87,8 +87,7 @@ Komedi romantis MetroPop. Versi final, disusun sebelum Bab 1.
 ### Babak 1: Setup & Pemicu
 
 - Akad di KUA digelar sebelum operasi *bypass* Ayah, dengan Ayah sebagai wali.
-- Sore itu Bu Endang bertemu Ibu di arisan dan keceplosan. Sepulang akad, Tika ditanya soal surat nikah. Ia menjawab, "Arga mau melamar, Ma."
-- Tika dan Arga sepakat mengaku dalam 60 hari, setelah Ayah pulih.
+- Sore itu Bu Endang bertemu Ibu di arisan dan keceplosan. Sepulang akad, Tika ditanya soal surat nikah. Ia menjawab, "Arga mau melamar, Ma."- Tika dan Arga sepakat mengaku dalam 60 hari, setelah Ayah pulih.
 - Ibu menyewa kantor Tika untuk acara lamaran.
 - Titik balik pertama: Mbak Vero menjual paket "Planner kami merancang lamarannya sendiri", termasuk siaran langsung. Tika setuju demi jabatan kepala tim. Kebohongan kini punya kontrak, penonton, dan tanggal.
 - Bab 1–5 yang sudah tayang menjadi setup tetap. Jangan menarik atau mengubahnya untuk menambal masalah bab setelahnya.
@@ -177,8 +176,7 @@ A-plot harus bergerak melalui kejadian nyata, bukan hanya daftar persiapan:
 
 - Sebelum menulis bab baru atau merevisi bab lama, baca catatan revisi penulis di `revision-notes.md`.
 - Baca bab-bab terdahulu yang relevan dari repo. Untuk bab baru, periksa seluruh bab yang sudah ada agar tidak mengulang adegan, dialog, narasi, detail, atau fungsi emosional.
-- Periksa akhir bab sebelumnya untuk memastikan kesinambungan waktu, balasan pesan, janji, tindakan, benda, dan batas pengetahuan tokoh.
-- Masukkan catatan revisi yang relevan ke Prompt Estafet sebagai daftar pemeriksaan wajib sebelum penulisan.
+- Periksa akhir bab sebelumnya untuk memastikan kesinambungan waktu, balasan pesan, janji, tindakan, benda, dan batas pengetahuan tokoh.- Masukkan catatan revisi yang relevan ke Prompt Estafet sebagai daftar pemeriksaan wajib sebelum penulisan.
 
 ### Aturan Prompt Estafet
 
