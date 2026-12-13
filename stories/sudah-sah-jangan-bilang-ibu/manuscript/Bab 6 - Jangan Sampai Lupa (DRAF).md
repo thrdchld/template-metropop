@@ -108,7 +108,7 @@ Arga mengangkat alis. “Ayah sudah mengkhawatirkan pekerjaanku.”
 
 Dia tertawa pelan.
 
-Makanan datang. Arga menggeser mangkukku sedikit menjauh dari pinggir meja sebelum pelayan meletakkan piring sambal. Aku mengambil jeruk nipis, memerasnya ke kuah, lalu mendorong wadah sambal ke tengah.
+Makanan datang. Arga menggeser mangkukku ke tengah meja ketika pelayan meletakkan piring sambal. Aku mengambil jeruk nipis, memerasnya ke kuah, lalu mendorong wadah sambal ke tengah.
 
 “Kamu mau?” tanyaku.
 
@@ -150,9 +150,9 @@ Setelah mangkukku hampir kosong, Arga kembali bertanya.
 
 Arga tersenyum. “Baik, Bu.”
 
-Aku meletakkan sendok. “Jangan panggil begitu. Aku belum jadi atasanmu.”
+Aku meletakkan sendok. “Jangan panggil aku begitu. Aku bukan atasanmu.”
 
-“Kalau begitu, panggil aku suami.”
+“Baik, istri.”
 
 Aku menatapnya. Dia mengatakannya dengan wajah biasa saja, seolah kalimat itu bukan sesuatu yang hanya bisa kami ucapkan ketika sedang berdua.
 
@@ -178,4 +178,4 @@ Arga membukakan jalan ketika sebuah motor lewat di belakangku. Setelah aku memak
 
 “Kamu juga.”
 
-Aku menyalakan motor. Arga masih berdiri di tepi jalan ketika aku mulai keluar dari area parkir. Sebelum berbelok, aku sempat mengangkat tangan. Dia membalas dengan anggukan, lalu berjalan kembali ke warung untuk mengambil helmnya.
+Aku menyalakan motor. Arga masih berdiri di tepi jalan ketika aku mulai keluar dari area parkir. Sebelum berbelok, aku sempat mengangkat tangan. Dia membalas dengan anggukan, lalu berjalan kembali ke warung. Helmnya masih tertinggal di kursi.
