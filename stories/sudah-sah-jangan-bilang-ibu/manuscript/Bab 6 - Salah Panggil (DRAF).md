@@ -92,7 +92,7 @@ Arga menatapku. “Kita datang ke rumah sakit. Masa harus jalan dengan jarak dua
 
 “Jangan panggil aku istri di depan Ibu.”
 
-“Kalau begitu, aku akan bersikap seperti calon suami yang sopan.”
+“Kalau begitu, aku panggil kamu Tika.”
 
 Aku menunjuknya dengan sendok kecil. “Jangan mulai.”
 
@@ -176,7 +176,7 @@ Ponselku berbunyi saat aku berhenti di lampu merah pertama.
 
 Aku tertawa sendiri di balik helm.
 
-**Besok aku tagih kopi kamu.**
+**Nanti aku tagih kopi kamu.**
 
 Balasannya datang sebelum lampu berubah hijau.
 
