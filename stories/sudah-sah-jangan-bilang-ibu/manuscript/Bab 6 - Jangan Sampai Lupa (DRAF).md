@@ -10,15 +10,17 @@ Selasa pagi, sebelum mulai bekerja, aku menelepon Ayah seperti yang kujanjikan k
 
 “Iya. Kamis nanti kamu bisa datang lebih pagi?”
 
-“Bisa. Memangnya Ayah harus sudah di rumah sakit jam berapa?”
+“Bisa. Ayah sudah tahu harus datang jam berapa?”
 
-“Belum ada kabar jam pastinya. Katanya nanti dihubungi lagi. Ayah cuma ingin kamu datang sebelum masuk ruang operasi.”
+“Belum. Rumah sakit katanya akan menghubungi lagi. Ayah cuma ingin kamu datang sebelum masuk ruang operasi.”
 
-“Kalau sudah dapat jadwalnya, langsung kabari aku. Nanti aku atur dari kantor.”
+“Kalau sudah ada kabar, langsung kasih tahu aku. Nanti aku atur dari kantor.”
 
-Ayah terdiam sebentar. “Jangan sampai pekerjaanmu terbengkalai.”
+“Jangan sampai pekerjaanmu terbengkalai.”
 
-“Enggak, Yah. Aku bisa atur.”
+“Bisa diatur, Yah.”
+
+Ayah diam sebentar sebelum kembali bicara.
 
 “Arga sudah tahu?”
 
@@ -26,148 +28,146 @@ Ayah terdiam sebentar. “Jangan sampai pekerjaanmu terbengkalai.”
 
 “Kalau dia bisa ikut, Ayah senang. Tapi jangan sampai dia harus meninggalkan pekerjaan kalau memang tidak bisa.”
 
-“Iya. Aku sampaikan dulu.”
+“Iya. Aku sampaikan.”
 
-Setelah berpamitan, aku menutup telepon lalu mengirim pesan kepada Arga.
+Setelah berpamitan, aku menutup telepon. Aku tidak langsung menghubungi Arga. Dia mungkin sedang bersiap memulai pekerjaannya juga. Lagi pula, lebih enak kalau aku menceritakannya langsung.
 
-**Aku sudah telepon Ayah. Beliau minta aku datang lebih pagi hari Kamis. Katanya kalau kamu bisa ikut, beliau senang.**
+Menjelang siang, aku mengirim pesan.
+
+**Aku sudah telepon Ayah. Nanti malam bisa ketemu? Ada yang mau kuceritakan.**
 
 Balasannya masuk beberapa menit kemudian.
 
-**Aku ingin ikut. Nanti malam kita ketemu? Aku mau dengar ceritanya langsung.**
-
 **Bisa. Setelah kerja?**
 
-**Bisa. Kita makan di dekat kantorku saja. Aku kirim lokasinya nanti.**
+**Iya.**
 
-Aku membalas dengan tanda setuju, lalu menyimpan ponsel. Hari kerja baru dimulai, dan masih ada beberapa hal yang harus kuselesaikan sebelum pulang.
+**Kita makan dekat kantorku saja. Nanti kukirim lokasinya.**
 
 ***
 
-Arga mengirim lokasi warung soto tak jauh dari kantornya menjelang sore. Aku sampai sekitar pukul tujuh, setelah menyelesaikan pekerjaan dan menembus lalu lintas yang mulai padat.
+Arga mengirim lokasi warung soto menjelang sore. Aku sampai sekitar pukul tujuh, setelah menyelesaikan pekerjaan dan melewati jalanan yang mulai padat.
 
-Dia sudah duduk di meja dekat dinding. Begitu melihatku, dia menggeser gelas di depannya dan menunjuk kursi kosong.
+Dia sudah duduk di meja dekat dinding. Begitu melihatku, dia menggeser gelas di depannya agar aku bisa meletakkan tas.
 
-“Macet?” tanyanya.
+“Lama?” tanyanya.
 
-“Lumayan. Kamu sudah lama?”
+“Menurut kamu?”
 
-“Baru pesan minum.”
+“Kalau aku jawab lama, kamu pasti punya alasan.”
 
-Aku meletakkan tas di kursi sebelah. “Tumben nggak pesan makanan duluan.”
+“Berarti sudah tahu jawabannya.”
 
-“Aku nggak tahu kamu mau makan apa.”
+Arga tersenyum. Aku duduk di hadapannya dan membuka menu yang tergeletak di meja.
 
-“Biasanya juga tahu.”
+“Kamu sudah pesan?”
 
-“Biasanya kamu yang bilang mau pesan apa.”
+“Belum. Aku tunggu kamu.”
 
-Aku membuka buku menu yang tergeletak di meja. “Soto ayam.”
+“Soto ayam.”
 
-Arga memanggil pelayan dan memesan dua porsi. Setelah pelayan pergi, dia kembali menatapku.
+“Masih sama?”
 
-“Jadi, Ayah bilang apa?”
+“Memangnya kenapa?”
 
-Aku menceritakan percakapan pagi tadi. Ayah belum mendapat jam pasti dari rumah sakit, tetapi ingin aku datang sebelum operasi dimulai. Aku juga menyampaikan bahwa Ayah senang kalau Arga bisa ikut.
+“Enggak. Aku cuma mau memastikan.”
 
-“Kalau begitu, aku usahakan datang,” katanya.
+Aku menutup menu. “Kalau sudah tahu, kenapa masih tanya?”
 
-“Jangan bilang sudah pasti dulu. Kamu masih harus bicara dengan kantor.”
+“Biar kamu merasa punya pilihan.”
 
-“Aku tahu. Besok aku tanyakan.”
+Aku tertawa kecil. Arga memanggil pelayan dan memesan dua porsi.
 
-“Kalau ternyata nggak bisa?”
+Setelah pesanan dicatat, dia menyandarkan punggung.
 
-“Aku kabari. Tapi aku mau coba atur.”
+“Jadi, ada apa?”
 
-Aku mengangguk. “Ayah juga bilang jangan sampai kamu meninggalkan pekerjaan kalau memang nggak bisa.”
+Aku menceritakan telepon pagi tadi. Ayah ingin aku datang sebelum operasi Kamis. Rumah sakit belum memberi tahu jam pastinya, tetapi Ayah akan mengabari begitu mendapat informasi. Aku juga menyampaikan bahwa Ayah akan senang kalau Arga bisa ikut.
 
-Arga tersenyum tipis. “Ayah lebih khawatir soal pekerjaanku daripada aku sendiri.”
+Arga tidak langsung menjawab. Dia mengusap sisi gelasnya dengan ibu jari, lalu mengangguk.
 
-“Namanya juga Ayah.”
+“Aku mau ikut.”
 
-“Kalau aku datang, nanti Tante tanya kenapa ikut?”
+“Kamu bisa?”
 
-“Ayah yang minta. Itu jawaban paling gampang.”
+“Besok aku bicara dulu dengan atasan. Aku perlu memastikan pekerjaanku bisa ditinggal.”
 
-“Berarti aku datang sebagai calon menantu yang rajin?”
+“Jangan dipaksakan kalau memang nggak bisa.”
 
-“Jangan terlalu rajin. Nanti Tante malah minta kamu bantu angkat barang.”
+“Aku tahu. Tapi aku akan coba.”
 
-Arga tertawa. “Kalau itu sih masih bisa.”
+“Ayah juga bilang begitu. Jangan sampai kamu meninggalkan pekerjaan kalau ternyata nggak memungkinkan.”
 
-Makanan datang. Kami berhenti membicarakan urusan Kamis untuk sementara. Arga mengambil kecap dari wadah di tengah meja, lalu menggesernya ke dekatku. Aku menuangkan sedikit ke mangkuk dan mulai makan.
+Arga mengangkat alis. “Ayah sudah mengkhawatirkan pekerjaanku.”
 
-Di sela-sela itu, ponselnya menyala. Dia membuka sesuatu, lalu mengetik beberapa kata.
+“Beliau memang begitu.”
 
-“Apa?” tanyaku.
+“Padahal aku belum tentu jadi datang.”
 
-“Catatan.”
+“Makanya jangan besar kepala dulu.”
 
-“Catatan apa?”
+Dia tertawa pelan.
 
-“Buat Kamis.”
+Makanan datang. Arga menggeser mangkukku sedikit menjauh dari pinggir meja sebelum pelayan meletakkan piring sambal. Aku mengambil jeruk nipis, memerasnya ke kuah, lalu mendorong wadah sambal ke tengah.
 
-Dia memiringkan layar sedikit. Ada beberapa baris pendek di aplikasi catatan: memastikan jadwal operasi, bicara dengan atasan, dan memberi kabar kepadaku.
+“Kamu mau?” tanyaku.
 
-Aku mengangkat alis. “Kamu bikin daftar?”
+“Sedikit.”
 
-“Biar nggak ada yang kelewat.”
+“Katanya sedikit.”
 
-“Cuma datang ke rumah sakit, Ga. Bukan mengurus pengajuan kredit.”
+“Memangnya aku pernah bilang banyak?”
 
-“Kalau cuma mengandalkan ingatan, nanti ada yang lupa.”
+“Setiap kali bilang sedikit, ujung-ujungnya kamu ambil lagi.”
 
-“Memangnya kamu pernah lupa janji?”
+Arga mengambil sambal dengan sendok kecil. “Berarti kamu sudah hafal.”
 
-“Belum. Aku cuma nggak mau ambil risiko.”
+“Sayangnya.”
 
-Aku tertawa kecil. “Kamu ini.”
+Kami makan beberapa saat tanpa membicarakan rumah sakit. Arga bercerita singkat tentang pekerjaannya, sementara aku mengeluhkan satu surel klien yang masuk menjelang jam pulang. Dia mendengarkan sambil sesekali menanggapi, tidak buru-buru mengubah obrolan menjadi daftar hal yang harus kuselesaikan.
 
-Arga menyimpan ponselnya dan kembali makan.
+Setelah mangkukku hampir kosong, Arga kembali bertanya.
 
-“Jangan sampai semua hal harus masuk catatan,” kataku.
+“Kalau jadwal operasinya sudah keluar, kamu langsung kabari aku, ya.”
 
-“Kalau penting, kenapa tidak?”
+“Iya. Kamu juga kabari soal izin kerja besok.”
 
-“Karena nanti aku harus bikin janji dulu kalau mau mengajak suami sendiri pergi.”
+“Siap.”
 
-Arga menahan senyum. “Kalau itu, kamu nggak perlu bikin janji.”
+“Jangan cuma siap.”
 
-“Bagus. Setidaknya ada satu pengecualian.”
+“Aku belum pernah mengingkari janji soal kabar.”
 
-Dia mengambil tisu di dekatku, lalu menyerahkannya. Ada kuah yang menetes di sisi mangkukku.
+“Belum. Jangan mulai.”
 
-“Kamu sendiri sudah makan?” tanyanya.
+Arga tersenyum. “Baik, Bu.”
 
-“Sudah. Tadi sempat makan sore.”
+Aku meletakkan sendok. “Jangan panggil begitu. Aku belum jadi atasanmu.”
 
-“Pantas dari tadi lama habisnya.”
+“Kalau begitu, panggil aku suami.”
 
-“Kalau mau cepat, makan saja punyaku.”
+Aku menatapnya. Dia mengatakannya dengan wajah biasa saja, seolah kalimat itu bukan sesuatu yang hanya bisa kami ucapkan ketika sedang berdua.
 
-“Jangan. Nanti kamu bilang aku mengambil jatahmu.”
+“Di tempat umum begini?”
 
-“Memang biasanya begitu.”
+“Memangnya ada yang kenal?”
 
-“Biasanya kamu juga tetap mengambil punyaku.”
+Aku menahan senyum, lalu kembali mengambil gelas.
 
-Aku tertawa. Arga melanjutkan makan tanpa membantah.
-
-Kami selesai makan tidak lama kemudian. Di depan warung, kendaraan berlalu-lalang di jalan yang masih ramai. Arga berjalan bersamaku sampai ke tempat motor diparkir.
+Kami selesai makan tidak lama kemudian. Arga ikut berjalan ke tempat motorku diparkir.
 
 “Besok aku kabari setelah bicara dengan atasan,” katanya.
 
-“Iya. Aku juga kabari kalau Ayah sudah dapat jadwal.”
+“Iya. Aku tunggu.”
 
-“Jangan lupa.”
+“Kalau Ayah sudah dapat jamnya, jangan lupa kabari aku.”
 
-Aku memasang helm. “Yang harus bikin catatan itu kamu, bukan aku.”
+“Tenang. Yang satu ini aku ingat.”
 
-“Kalau begitu, aku catat kamu harus kabari aku.”
+Arga membukakan jalan ketika sebuah motor lewat di belakangku. Setelah aku memakai helm, dia mundur selangkah.
 
-“Jangan. Nanti catatannya penuh.”
+“Hati-hati.”
 
-Arga tertawa kecil. Kami berpamitan sebelum berangkat ke arah masing-masing.
+“Kamu juga.”
 
-Dalam perjalanan pulang, aku teringat satu baris di catatannya: memberi kabar kepadaku. Padahal, untuk urusan itu, dia tidak pernah perlu diingatkan.
+Aku menyalakan motor. Arga masih berdiri di tepi jalan ketika aku mulai keluar dari area parkir. Sebelum berbelok, aku sempat mengangkat tangan. Dia membalas dengan anggukan, lalu berjalan kembali ke warung untuk mengambil helmnya.
