@@ -132,7 +132,7 @@ Arga melihat perkedel di tangannya, lalu membelahnya menjadi dua. “Sekarang se
 
 “Enak saja.” Aku mengambil bagian yang lebih besar sebelum dia sempat protes.
 
-Kami makan beberapa saat tanpa membicarakan rumah sakit. Arga bercerita singkat tentang pekerjaannya, sementara aku mengeluhkan satu surel klien yang masuk menjelang jam pulang. Dia mendengarkan sambil sesekali menanggapi, tidak buru-buru mengubah obrolan menjadi daftar hal yang harus kuselesaikan.
+Kami makan beberapa saat tanpa membicarakan rumah sakit. Arga bercerita singkat tentang pekerjaannya, sementara aku mengeluhkan satu surel klien yang masuk menjelang jam pulang. Dia sesekali menanggapi, lalu bercerita sedikit tentang pekerjaannya sendiri.
 
 Setelah mangkukku hampir kosong, Arga kembali bertanya.
 
@@ -154,7 +154,7 @@ Aku meletakkan sendok. “Jangan panggil aku begitu. Aku bukan atasanmu.”
 
 “Baik, istri.”
 
-Aku menatapnya. Dia mengatakannya dengan wajah biasa saja, seolah kalimat itu bukan sesuatu yang hanya bisa kami ucapkan ketika sedang berdua.
+Aku menatapnya. Arga malah kembali mengaduk kuah sotonya, seolah baru saja mengatakan hal paling biasa.
 
 “Di tempat umum begini?”
 
@@ -172,7 +172,7 @@ Kami selesai makan tidak lama kemudian. Arga ikut berjalan ke tempat motorku dip
 
 “Tenang. Yang satu ini aku ingat.”
 
-Arga membukakan jalan ketika sebuah motor lewat di belakangku. Setelah aku memakai helm, dia mundur selangkah.
+Arga menahan lenganku sebentar ketika sebuah motor melintas di belakangku. Setelah aku memakai helm, dia mundur selangkah.
 
 “Hati-hati.”
 
