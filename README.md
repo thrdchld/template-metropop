@@ -19,7 +19,7 @@ Repo ini adalah ruang kerja untuk satu novel. Semua dokumen dan naskah di dalamn
 
 ## Dokumen proyek
 
-- `AI_INSTRUCTIONS.md`: aturan kerja dan alur penulisan dan tiga lapis audit AI.
+- `AI_INSTRUCTIONS.md`: aturan kerja AI, termasuk prosedur penulisan dan tiga lapis audit.
 - `story-bible.md`: rancangan, karakter, arc, kanon dasar, dan panduan gaya.
 - `STORY_FACTS.md`: kejadian aktual dari bab yang disetujui dan posisi cerita.
 - `revision-notes.md`: koreksi serta preferensi editorial yang berlaku ke depan.
