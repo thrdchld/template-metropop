@@ -1,30 +1,31 @@
-# Template Novel MetroPop
+# [Judul Novel]
 
-Repo ini adalah **template GitHub untuk membuat satu proyek novel MetroPop**. Gunakan tombol **Use this template** untuk membuat repo baru bagi setiap cerita.
+**Penulis:** [Nama pena]  
+**Genre:** MetroPop [subgenre]  
+**POV:** [Sudut pandang]  
+**Status:** Perencanaan
 
-**Satu repo hasil salinan = satu cerita.** Jangan menaruh beberapa novel di dalam satu repo.
+Repo ini adalah ruang kerja untuk satu novel. Semua dokumen dan naskah di dalamnya harus merujuk pada cerita yang sama.
 
-## Cara menggunakan
+## Mulai bekerja
 
-1. Klik **Use this template** lalu buat repo baru untuk satu judul.
-2. Berikan Story Bible, premis, outline, atau dokumen cerita yang sudah kamu punya kepada AI.
-3. Minta AI membaca bahan tersebut dan **menyesuaikannya ke struktur template**, bukan menulis ulang atau mengarang isi baru.
-4. AI harus memetakan rancangan cerita dan pembagian arc ke Story Bible, kejadian aktual ke Story Facts, preferensi ke Revision Notes, serta naskah ke folder Manuscript.
-5. Sebelum menulis suatu arc, minta AI memeriksa apakah arah, konflik, dan kebutuhan bab dalam arc tersebut sudah cukup solid.
-6. Setelah arc siap, tulis satu bab pada satu waktu. Selesaikan revisi dan persetujuan bab sebelum melanjutkan.
+1. Baca `AI_INSTRUCTIONS.md` sebelum mengerjakan cerita.
+2. Lengkapi atau adaptasikan bahan cerita ke `story-bible.md`.
+3. Periksa kesiapan Arc 1 sebelum mulai menulis.
+4. Tulis satu bab pada satu waktu melalui proses penulisan dan audit berlapis.
+5. Simpan naskah di `manuscript/`.
+6. Perbarui `STORY_FACTS.md` hanya setelah bab disetujui penulis.
+7. Simpan koreksi lintas bab di `revision-notes.md`.
 
-## Isi template
+## Dokumen proyek
 
-- `AI_INSTRUCTIONS.md`: instruksi utama agar AI memahami fungsi repo, mengadaptasi bahan cerita lama, merancang dan memeriksa arc, menulis, serta menjaga kanon.
-- `story-bible.md`: rancangan cerita, pembagian arc, dan panduan penulisan.
-- `STORY_FACTS.md`: catatan kejadian yang telah disetujui dan posisi cerita.
-- `revision-notes.md`: koreksi serta preferensi penulis.
-- `manuscript/`: naskah bab.
+- `AI_INSTRUCTIONS.md`: aturan kerja dan alur audit AI.
+- `story-bible.md`: rancangan, karakter, arc, kanon dasar, dan panduan gaya.
+- `STORY_FACTS.md`: kejadian aktual dari bab yang disetujui dan posisi cerita.
+- `revision-notes.md`: koreksi serta preferensi editorial yang berlaku ke depan.
+- `manuscript/`: naskah bab, satu file per bab.
+- `docs/TEMPLATE_GUIDE.md`: penjelasan penggunaan template induk. Dokumen ini bukan sumber kanon cerita.
 
-## Prinsip kerja
+## Prinsip
 
-Cerita dikembangkan dalam beberapa arc agar perencanaan dan pemeriksaan bisa dilakukan bertahap. Sebelum menulis setiap arc, pastikan tujuan, konflik, perkembangan, kebutuhan bab, dan arah akhirnya cukup solid. Setelah itu, kerjakan bab satu per satu dan tinjau arc setelah selesai.
-
-Untuk **Arc 1**, kisaran awal sekitar **600–900 kata per bab**. Bab boleh lebih pendek jika memang sudah utuh. Pada arc berikutnya, panjang bab fleksibel dan boleh lebih dari 1.000 kata jika momen cerita membutuhkan ruang. Tidak ada batas atas, jumlah bab, atau jumlah arc yang diwajibkan.
-
-Jangan mengompres cerita agar cepat selesai. Beri ruang pada momen penting tanpa memanjangkan bagian yang tidak memiliki fungsi.
+Rancang arc secukupnya, periksa sebelum memulai, lalu kerjakan bab satu per satu. Jangan mengunci jumlah bab atau memaksakan panjang tertentu jika kebutuhan cerita berbeda. Jangan mengubah rencana menjadi fakta, dan jangan mengubah kanon tanpa keputusan penulis.
