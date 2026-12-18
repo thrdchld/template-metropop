@@ -11,8 +11,8 @@ Repo ini adalah ruang kerja untuk satu novel. Semua dokumen dan naskah di dalamn
 
 1. Baca `AI_INSTRUCTIONS.md` sebelum mengerjakan cerita.
 2. Lengkapi atau adaptasikan bahan cerita ke `story-bible.md`.
-3. Periksa kesiapan Arc 1 sebelum mulai menulis.
-4. Tulis satu bab pada satu waktu: commit draf, lalu tiga audit berurutan (kontinuitas, bahasa/karakterisasi, editorial), masing-masing dengan checkpoint commit.
+3. Periksa kesiapan arc yang akan dimulai sebelum menulis arc tersebut.
+4. Tulis satu bab pada satu waktu: commit draf, lalu tiga audit berurutan (kontinuitas/logika, bahasa/karakterisasi, editorial), masing-masing dengan checkpoint commit. Setelah validasi regresi, serahkan bab untuk persetujuan penulis; jangan lanjut ke bab berikutnya sebelum disetujui.
 5. Simpan naskah di `manuscript/`.
 6. Perbarui `STORY_FACTS.md` hanya setelah bab disetujui penulis.
 7. Simpan koreksi lintas bab di `revision-notes.md`.

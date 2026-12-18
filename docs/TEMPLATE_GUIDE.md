@@ -7,9 +7,10 @@ Dokumen ini hanya menjelaskan cara menggunakan repo template induk. Pada repo no
 1. Buka repo template induk dan pilih **Use this template**.
 2. Buat satu repo baru untuk satu novel.
 3. Pastikan hasil salinan memiliki `README.md`, `AI_INSTRUCTIONS.md`, `story-bible.md`, `STORY_FACTS.md`, `revision-notes.md`, dan `manuscript/` langsung di root.
-4. Ganti placeholder identitas proyek.
-5. Berikan Story Bible dan bahan pendukung kepada AI, lalu minta adaptasi ke dokumen yang tersedia.
-6. Minta audit konsistensi dokumen sebelum mulai menulis.
+4. Pastikan branch utama bernama `main`, atau sesuaikan instruksi utama jika nama branch berbeda.
+5. Ganti placeholder identitas proyek.
+6. Berikan Story Bible dan bahan pendukung kepada AI, lalu minta adaptasi ke dokumen yang tersedia.
+7. Minta audit konsistensi dokumen sebelum mulai menulis.
 
 ## Alur kerja novel
 
@@ -27,7 +28,7 @@ Setiap bab melalui empat checkpoint commit:
 3. Audit Lapis 2: bahasa dan karakterisasi, perbaikan, lalu commit.
 4. Audit Lapis 3: editorial, ritme, dan pengalaman pembaca, perbaikan, lalu commit.
 
-Setelah itu lakukan validasi akhir. Jika satu audit tidak menghasilkan perubahan, buat empty commit sebagai checkpoint; jangan membuat perubahan kosmetik. Jika audit menemukan persoalan kanon yang perlu keputusan penulis, hentikan bagian terkait dan tanyakan. Commit draf dan ketiga commit audit bukan persetujuan bab. Serahkan bab kepada penulis dan berhenti sampai ada persetujuan. Setelah penulis menyetujui bab, Story Facts diperbarui dan di-commit secara terpisah.
+Setelah itu lakukan pemeriksaan regresi terhadap kontinuitas, bahasa, karakterisasi, ejaan, tanda baca, dan format. Jika pemeriksaan regresi menemukan masalah, perbaiki, commit, dan ulangi audit yang terdampak. Jika satu audit tidak menghasilkan perubahan, buat empty commit sebagai checkpoint jika didukung; jangan membuat perubahan kosmetik. Jika audit menemukan persoalan kanon yang perlu keputusan penulis, hentikan bagian terkait dan laporkan tahap yang tertahan. Commit draf dan ketiga commit audit bukan persetujuan bab. Serahkan bab kepada penulis dan berhenti sampai ada persetujuan eksplisit. Diam atau berpindah topik bukan persetujuan. Setelah penulis menyetujui bab, ubah status file menjadi DISETUJUI, perbarui Story Facts, lalu commit pembaruan kanon secara terpisah.
 
 ## Prinsip penggunaan
 
