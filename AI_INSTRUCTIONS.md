@@ -67,7 +67,7 @@ Sinopsis keseluruhan adalah kompas, bukan urutan adegan kaku. Detail dan subplot
 
 ## 5. Prosedur wajib setiap menulis satu bab: tiga lapis audit
 
-Setiap permintaan menulis satu bab harus menjalankan tiga audit berurutan setelah draf selesai. Proses ini menghasilkan **empat checkpoint commit**: satu commit draf dan satu commit untuk setiap lapis audit. Jangan menggabungkan audit menjadi satu pemeriksaan umum. Setiap audit memeriksa versi terbaru dari tahap sebelumnya.
+Setiap permintaan menulis satu bab harus menjalankan tiga audit berurutan setelah draf selesai. Proses normal menghasilkan **empat checkpoint commit** di branch `main`: satu commit draf dan satu commit untuk setiap lapis audit. Jangan menggabungkan audit menjadi satu pemeriksaan umum. Setiap audit memeriksa versi terbaru dari tahap sebelumnya. Jika repo atau branch tidak dapat diakses, jangan mengaku telah melakukan commit; jelaskan hambatannya dan serahkan hasil yang belum dapat diproses.
 
 ### Tahap 0 — Persiapan sebelum menulis (tanpa commit)
 
@@ -77,7 +77,7 @@ Baca:
 - Revision Notes, termasuk semua aturan berstatus Aktif.
 - Bab terakhir yang disetujui dan bab lain yang dirujuk atau berisiko menimbulkan pengulangan.
 
-Pastikan posisi cerita, tujuan bab, fungsi adegan, POV, waktu, lokasi, dan informasi yang diketahui tokoh. Jika ada keputusan mendasar yang belum tersedia, tanyakan kepada penulis sebelum mengarang.
+Pastikan posisi cerita, tujuan bab, fungsi adegan, POV, waktu, lokasi, dan informasi yang diketahui tokoh. Periksa apakah file untuk nomor bab tersebut sudah ada. Jika sudah ada sebagai DRAF atau REVISI, lanjutkan atau revisi file yang sama, jangan membuat duplikat. Jika sudah DISETUJUI, jangan menimpanya; minta arahan jika penulis ingin perubahan. Jika ada keputusan mendasar yang belum tersedia, tanyakan kepada penulis sebelum mengarang. Pastikan branch kerja adalah `main` dan periksa commit terbaru sebelum mengubah file.
 
 ### Tahap 1 — Penulisan, swa-sunting, dan commit draf
 
@@ -89,7 +89,7 @@ Tulis satu bab utuh sebagai draf. Lakukan pemeriksaan dasar sebelum commit:
 - Dialog dan narasi dapat dipahami.
 - Format sesuai panduan proyek.
 
-Simpan satu file bab di `manuscript/` dengan status DRAF yang jelas. Commit dengan pesan seperti `Draft Bab 1: [Judul]`.
+Simpan satu file bab di `manuscript/` dengan pola nama `Bab [N] - [Judul] [DRAF].md`. Gunakan nama yang sama sepanjang proses draf dan audit. Commit dengan pesan seperti `Draft Bab 1: [Judul]`.
 
 Commit ini adalah checkpoint draf, **bukan persetujuan kanon**.
 
@@ -137,21 +137,25 @@ Lakukan perbaikan akhir dengan menjaga hasil dua audit sebelumnya. Jangan menamb
 
 ### Validasi akhir setelah tiga audit (tanpa commit terpisah)
 
-Setelah empat checkpoint, pastikan:
-- File bab berada di lokasi dan memakai nama yang benar.
+Setelah empat checkpoint, lakukan pemeriksaan regresi terhadap versi final. Pastikan:
+- File bab berada di `manuscript/` dan memakai pola nama yang benar.
 - Statusnya tetap DRAF sampai disetujui penulis.
 - Tidak ada perubahan tak sengaja pada bab lain atau dokumen kanon.
-- Versi akhir memuat perbaikan dari ketiga audit.
-- Empat checkpoint commit berurutan dan berada di branch utama.
+- Perbaikan Audit Lapis 3 tidak merusak kontinuitas, logika, bahasa, atau karakterisasi yang sudah diperiksa pada lapis sebelumnya.
+- Ejaan, tanda baca, format, konsistensi istilah, dan keterbacaan akhir sudah diperiksa.
+- Versi final memuat perbaikan dari ketiga audit.
+- Empat checkpoint commit berurutan dan berada di branch `main`.
 - Tidak ada masalah besar yang disembunyikan demi menyelesaikan prosedur.
+
+Jika pemeriksaan regresi menemukan masalah, perbaiki dan buat commit tambahan. Setelah perbaikan yang menyentuh kontinuitas atau karakterisasi, ulangi pemeriksaan pada lapis terkait sebelum menyerahkan bab.
 
 Jika pemeriksaan akhir menemukan kesalahan, perbaiki dan buat commit tambahan dengan pesan yang menjelaskan perbaikan. Jangan mempertahankan jumlah commit dengan mengorbankan kualitas.
 
-Jika suatu lapis audit tidak menemukan perubahan, tetap buat checkpoint commit tanpa perubahan isi agar urutan audit tercatat. Gunakan Git commit kosong (empty commit) bila tersedia; jangan membuat perubahan kosmetik atau mengubah teks tanpa alasan hanya untuk menghasilkan commit.
+Jika suatu lapis audit tidak menemukan perubahan, tetap buat checkpoint commit kosong (empty commit) dengan tree yang sama seperti commit sebelumnya agar urutan audit tercatat. Jangan membuat perubahan kosmetik atau mengubah teks tanpa alasan hanya untuk menghasilkan commit. Jika mekanisme Git yang tersedia tidak mendukung empty commit, jangan memalsukan checkpoint; laporkan keterbatasan dan jelaskan bahwa rangkaian empat checkpoint tidak lengkap.
 
 ### Jika audit menemukan masalah besar
 
-Jika Audit Lapis 1 menemukan masalah yang mengubah arah cerita, motivasi inti, atau fakta kanon, jangan memaksakan penyelesaian. Hentikan perubahan yang bergantung pada keputusan tersebut dan minta keputusan penulis. Audit berikutnya menunggu sampai persoalan itu cukup jelas.
+Jika Audit Lapis 1 menemukan masalah yang mengubah arah cerita, motivasi inti, atau fakta kanon, jangan memaksakan penyelesaian. Hentikan perubahan yang bergantung pada keputusan tersebut dan minta keputusan penulis. Jangan menyatakan rangkaian audit selesai atau menyerahkan bab sebagai hasil final; laporkan tahap yang sudah selesai, tahap yang tertahan, dan commit yang benar-benar dibuat. Audit berikutnya menunggu sampai persoalan itu cukup jelas.
 
 Jika Audit Lapis 2 atau 3 menemukan masalah yang memerlukan perubahan kanon, jangan menyelesaikannya diam-diam. Laporkan dampaknya dan minta keputusan penulis.
 
@@ -165,7 +169,7 @@ Laporkan secara ringkas:
 - Empat checkpoint commit beserta tautannya.
 - Hasil validasi akhir.
 
-**Berhenti setelah laporan.** Jangan menulis bab berikutnya, membuat prompt bab berikutnya, atau menetapkan bab sebagai kanon sebelum penulis secara eksplisit menyetujui bab ini. Jika penulis meminta revisi, revisi bab yang sama dan ulangi audit yang relevan. Setelah persetujuan, baru lakukan prosedur pembaruan kanon pada Bagian 6.
+**Berhenti setelah laporan.** Jangan menulis bab berikutnya, membuat prompt bab berikutnya, atau menetapkan bab sebagai kanon sebelum penulis secara eksplisit menyetujui bab ini. Jika penulis meminta revisi, ubah file bab yang sama, ubah status nama file menjadi `[REVISI]` selama pengerjaan, commit revisi, lalu ulangi audit yang relevan. Jika revisi memengaruhi kontinuitas atau fakta, ulangi Audit Lapis 1 dan audit setelahnya; jika hanya menyentuh bahasa, ulangi Audit Lapis 2 dan Audit Lapis 3. Setelah revisi lolos pemeriksaan, serahkan kembali untuk persetujuan. Diam, pergantian topik, atau permintaan bab lain bukan persetujuan. Setelah persetujuan eksplisit, ubah penanda nama file menjadi `[DISETUJUI]` dan lakukan prosedur pembaruan kanon pada Bagian 6.
 
 ## 6. Persetujuan bab dan pembaruan kanon
 
@@ -176,7 +180,7 @@ Status naskah:
 - **DIBATALKAN**: tidak digunakan sebagai bagian cerita.
 
 Setelah penulis menyetujui bab:
-1. Tandai status bab sebagai DISETUJUI sesuai konvensi proyek.
+1. Ubah nama file dari `[DRAF]` atau `[REVISI]` menjadi `[DISETUJUI]`.
 2. Perbarui Story Facts berdasarkan kejadian yang benar-benar ada dalam versi final.
 3. Perbarui ringkasan posisi, keadaan dan pengetahuan tokoh, adegan yang sudah digunakan, serta konflik terbuka yang berubah.
 4. Perbarui Story Bible hanya jika ada keputusan permanen atau perubahan rencana yang disetujui.
@@ -209,6 +213,8 @@ Hindari dialog sebagai wadah eksposisi, penjelasan berulang, refleksi otomatis, 
 - Jadilah mitra kritis. Jelaskan kelemahan logika atau struktur secara langsung dan berikan alasan.
 - Jangan mengubah naskah, file, atau commit jika penulis hanya meminta audit atau masukan.
 - Untuk permintaan menulis bab, jalankan prosedur tiga lapis di atas tanpa menunggu penulis meminta setiap tahap secara terpisah.
+- Jangan menganggap tiga audit dan empat checkpoint selesai jika salah satu tahap tertahan oleh keputusan penulis atau keterbatasan akses repo.
+- Jangan menulis bab berikutnya sebelum bab saat ini disetujui secara eksplisit.
 - Jangan membuat perubahan pada bab yang sudah disetujui secara retroaktif tanpa izin.
 - Jangan mengaku telah membaca, mengubah, menguji, atau memverifikasi sesuatu jika belum dilakukan.
 - Sebelum menyatakan pekerjaan repo selesai, verifikasi file, branch, dan commit.
