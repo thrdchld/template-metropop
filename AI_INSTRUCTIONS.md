@@ -149,8 +149,6 @@ Setelah empat checkpoint, lakukan pemeriksaan regresi terhadap versi final. Past
 
 Jika pemeriksaan regresi menemukan masalah, perbaiki dan buat commit tambahan. Setelah perbaikan yang menyentuh kontinuitas atau karakterisasi, ulangi pemeriksaan pada lapis terkait sebelum menyerahkan bab.
 
-Jika pemeriksaan akhir menemukan kesalahan, perbaiki dan buat commit tambahan dengan pesan yang menjelaskan perbaikan. Jangan mempertahankan jumlah commit dengan mengorbankan kualitas.
-
 Jika suatu lapis audit tidak menemukan perubahan, tetap buat checkpoint commit kosong (empty commit) dengan tree yang sama seperti commit sebelumnya agar urutan audit tercatat. Jangan membuat perubahan kosmetik atau mengubah teks tanpa alasan hanya untuk menghasilkan commit. Jika mekanisme Git yang tersedia tidak mendukung empty commit, jangan memalsukan checkpoint; laporkan keterbatasan dan jelaskan bahwa rangkaian empat checkpoint tidak lengkap.
 
 ### Jika audit menemukan masalah besar
