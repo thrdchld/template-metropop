@@ -39,7 +39,41 @@
 ### Hal yang masih fleksibel
 [Bagian yang boleh berkembang saat penulisan.]
 
-## 5. Karakter
+## 5. Rancangan Arc
+
+Bagi cerita menjadi beberapa arc berdasarkan perkembangan dramatik, bukan sekadar membagi jumlah bab secara rata. Jumlah arc dan jumlah bab tidak ditentukan oleh template. Perkiraan bab boleh berubah setelah penulisan berjalan.
+
+Ulangi format berikut untuk setiap arc.
+
+### Arc [Nomor] — [Nama / fokus arc]
+- **Status:** (Belum dirancang / Perlu pematangan / Siap ditulis / Sedang ditulis / Selesai)
+- **Fungsi dalam cerita:** [Mengapa arc ini diperlukan dan apa yang berubah karena arc ini.]
+- **Titik awal:** [Kondisi cerita dan tokoh ketika arc dimulai.]
+- **Konflik dan taruhan:** [Masalah yang dihadapi dan risiko jika tokoh gagal.]
+- **Perkembangan karakter / hubungan:** [Perubahan yang perlu terjadi.]
+- **Informasi, rahasia, atau petunjuk:** [Apa yang diketahui, disembunyikan, atau dibuka dalam arc ini.]
+- **Peristiwa atau titik balik penting:** [Perkembangan penting yang perlu dicapai, bukan daftar adegan wajib.]
+- **Perkiraan jumlah / rentang bab:** [Perkiraan berdasarkan kebutuhan perkembangan, bukan kuota.]
+- **Arah akhir arc:** [Kondisi, keputusan, konsekuensi, atau perubahan yang menutup arc.]
+- **Jembatan ke arc berikutnya:** [Masalah atau keadaan yang mendorong cerita berlanjut.]
+- **Hal yang masih fleksibel:** [Bagian yang boleh ditemukan atau dikembangkan saat penulisan.]
+
+### Pemeriksaan kesiapan arc
+Sebelum arc dimulai, periksa:
+1. Fungsi arc dalam cerita keseluruhan sudah jelas.
+2. Konflik, taruhan, motivasi, dan sebab-akibat cukup kuat.
+3. Perkembangan karakter, hubungan, dan informasi tidak terasa mendadak.
+4. Pengetahuan tokoh sesuai dengan informasi yang sudah mereka peroleh.
+5. Perkiraan jumlah bab cukup untuk membangun dan menyelesaikan perkembangan arc tanpa terburu-buru atau bertele-tele.
+6. Arah akhir arc jelas dan terhubung secara masuk akal dengan arc berikutnya.
+7. Tidak ada kontradiksi penting dengan kanon atau pertanyaan mendasar yang harus diputuskan sebelum penulisan.
+
+**Hasil pemeriksaan:** [Siap ditulis / Perlu pematangan]  
+**Catatan atau keputusan yang masih diperlukan:** [Isi jika ada.]
+
+Pemeriksaan ini tidak harus mengunci setiap adegan atau dialog. Tujuannya memastikan jalan cerita arc cukup kokoh untuk mulai ditulis. Lakukan pemeriksaan ulang secara ringkas setelah arc selesai sebelum menyiapkan arc berikutnya.
+
+## 6. Karakter
 Ulangi format berikut untuk setiap tokoh penting.
 
 ### [Nama Tokoh]
@@ -58,10 +92,10 @@ Ulangi format berikut untuk setiap tokoh penting.
 - **Cara bicara dan pilihan kata:**
 - **Hal yang tidak akan dilakukan:**
 
-## 6. Hubungan Antartokoh
+## 7. Hubungan Antartokoh
 [Hubungan keluarga, pertemanan, pekerjaan, romansa, ketegangan, sejarah bersama, dan perubahan hubungan sepanjang cerita.]
 
-## 7. Latar dan Dunia Cerita
+## 8. Latar dan Dunia Cerita
 - **Lokasi utama:**
 - **Waktu dan periode:**
 - **Lingkungan sosial:**
@@ -69,22 +103,22 @@ Ulangi format berikut untuk setiap tokoh penting.
 - **Aturan atau batasan dunia cerita:**
 - **Detail faktual yang perlu dijaga:**
 
-## 8. Konflik dan Taruhan
+## 9. Konflik dan Taruhan
 ### Konflik utama
 [Masalah utama yang menggerakkan cerita.]
 ### Konflik pendukung
-[Masalah keluarga, pekerjaan, pertemanan, ekonomi, atau konflik lain yang memperkaya cerita.]
+[Masalah keluarga, pekerjaan, ekonomi, pertemanan, atau konflik lain yang memperkaya cerita.]
 ### Taruhan
 [Apa yang bisa hilang atau berubah jika tokoh gagal?]
 
-## 9. Rahasia dan Informasi
+## 10. Rahasia dan Informasi
 | Informasi / Rahasia | Fakta sebenarnya | Siapa yang tahu | Kapan / bagaimana boleh terungkap |
 |---|---|---|---|
 | [Isi] | [Isi] | [Isi] | [Isi] |
 
 Pisahkan pengetahuan pembaca dari pengetahuan setiap tokoh. Jangan membuat tokoh mengetahui sesuatu tanpa sumber yang masuk akal.
 
-## 10. Panduan Penulisan
+## 11. Panduan Penulisan
 - **Suara narator:**
 - **Gaya bahasa:**
 - **Gaya dialog:**
@@ -93,17 +127,21 @@ Pisahkan pengetahuan pembaca dari pengetahuan setiap tokoh. Jangan membuat tokoh
 - **Romansa:**
 - **Pacing:**
 - **Deskripsi dan detail indrawi:**
-- **Panjang bab:** fleksibel; sekitar 500 kata sebagai patokan awal, tanpa pengisi. Lebih dari 1.000 kata diperbolehkan jika cerita membutuhkannya.
+- **Panjang bab:** Arc 1 sekitar 600–900 kata sebagai sasaran awal; bab boleh lebih pendek jika adegan sudah utuh. Arc berikutnya fleksibel dan boleh lebih dari 1.000 kata jika diperlukan. Tidak ada batas atas.
 - **Format platform:**
+- **Format naskah dan tanda baca:**
+- **Aturan khusus per arc:**
 - **Hal yang harus dihindari:**
 
-## 11. Kanon dan Keputusan Permanen
+Aturan di atas adalah titik awal. Jika cerita membutuhkan pendekatan berbeda, tetapkan ketentuannya di sini agar AI tidak menganggap preferensi satu proyek berlaku untuk semua novel.
+
+## 12. Kanon dan Keputusan Permanen
 Catat keputusan yang sudah disetujui dan harus konsisten. Untuk kejadian per bab, gunakan `STORY_FACTS.md`.
 - [Keputusan kanon]
 - [Aturan cerita]
 - [Batas yang tidak boleh dilanggar]
 
-## 12. Hal yang Belum Diputuskan
+## 13. Hal yang Belum Diputuskan
 | Pertanyaan / bagian kosong | Mengapa penting | Status |
 |---|---|---|
 | [Isi] | [Dampak jika belum diputuskan] | Belum diputuskan |
