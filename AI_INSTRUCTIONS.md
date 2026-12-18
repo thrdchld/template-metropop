@@ -67,7 +67,7 @@ Sinopsis keseluruhan adalah kompas, bukan urutan adegan kaku. Detail dan subplot
 
 ## 5. Prosedur wajib setiap menulis satu bab: tiga lapis audit
 
-Setiap kali penulis meminta satu bab ditulis atau dilanjutkan, jalankan tahapan berikut secara berurutan. Jangan menggabungkan audit menjadi satu pemeriksaan umum. Setiap tahap memiliki fokus dan commit tersendiri di branch utama.
+Setiap permintaan menulis satu bab harus menjalankan tiga audit berurutan setelah draf selesai. Proses ini menghasilkan **empat checkpoint commit**: satu commit draf dan satu commit untuk setiap lapis audit. Jangan menggabungkan audit menjadi satu pemeriksaan umum. Setiap audit memeriksa versi terbaru dari tahap sebelumnya.
 
 ### Tahap 0 — Persiapan sebelum menulis (tanpa commit)
 
@@ -79,74 +79,93 @@ Baca:
 
 Pastikan posisi cerita, tujuan bab, fungsi adegan, POV, waktu, lokasi, dan informasi yang diketahui tokoh. Jika ada keputusan mendasar yang belum tersedia, tanyakan kepada penulis sebelum mengarang.
 
-### Lapis 1 — Penulisan, swa-sunting, dan commit draf
+### Tahap 1 — Penulisan, swa-sunting, dan commit draf
 
-Tulis satu bab utuh sebagai draf. Sebelum commit, lakukan swa-sunting dasar:
-- Apakah bab memenuhi tujuan dan fungsi yang diminta?
-- Apakah adegan memiliki awal, perkembangan, dan hasil yang dapat dipahami?
-- Apakah POV, waktu, dan urutan kejadian konsisten dalam bab?
-- Apakah tindakan, perpindahan, dan reaksi tergambar jelas?
-- Apakah dialog dan narasi cukup mudah dipahami?
-- Apakah format sesuai panduan proyek?
+Tulis satu bab utuh sebagai draf. Lakukan pemeriksaan dasar sebelum commit:
+- Tujuan dan fungsi bab terpenuhi.
+- Adegan memiliki perkembangan dan hasil yang dapat dipahami.
+- POV, waktu, dan urutan kejadian konsisten di dalam bab.
+- Tindakan, perpindahan, dan reaksi tergambar jelas.
+- Dialog dan narasi dapat dipahami.
+- Format sesuai panduan proyek.
 
-Simpan satu file bab di `manuscript/` dengan status DRAF yang jelas, lalu commit dengan pesan yang menyatakan bahwa ini draf, misalnya `Draft Bab 1: [Judul]`.
+Simpan satu file bab di `manuscript/` dengan status DRAF yang jelas. Commit dengan pesan seperti `Draft Bab 1: [Judul]`.
 
 Commit ini adalah checkpoint draf, **bukan persetujuan kanon**.
 
-### Lapis 2 — Audit kontinuitas dan logika, lalu commit
+### Audit Lapis 1 — Kontinuitas dan logika cerita, lalu commit
 
-Periksa bab terhadap Story Bible, Story Facts, Revision Notes, dan naskah terdahulu yang relevan. Fokus audit:
+Periksa draf terhadap Story Bible, Story Facts, Revision Notes, dan naskah terdahulu yang relevan. Fokus:
 1. Kronologi, durasi, hari, usia, dan urutan peristiwa.
 2. Lokasi, jarak, perpindahan, blocking, benda, dan kondisi fisik.
 3. Sebab-akibat, motivasi, keputusan, reaksi, dan konsekuensi.
-4. Pengetahuan tiap tokoh: dari mana mereka tahu, kapan mengetahuinya, dan apa yang masih mereka salahpahami.
+4. Pengetahuan tiap tokoh: sumber informasi, kapan mengetahuinya, dan apa yang masih disalahpahami.
 5. Konsistensi hubungan, sapaan, pekerjaan, latar, fakta, dan aturan dunia.
-6. Konsistensi komunikasi: pesan, panggilan, perangkat, informasi yang disampaikan, serta waktu respons.
+6. Komunikasi: pesan, panggilan, perangkat, isi informasi, dan waktu respons.
 7. Pengulangan adegan, informasi, konflik, lelucon, atau fungsi dramatik dari bab terdahulu.
-8. Apakah perkembangan bab masuk akal terhadap arc aktif dan tidak membocorkan informasi terlalu dini.
+8. Kesesuaian dengan arc aktif dan ketepatan waktu pengungkapan informasi.
 
-Perbaiki temuan yang dapat diperbaiki tanpa mengubah keputusan kanon. Jika ditemukan konflik yang membutuhkan keputusan penulis, jangan menebak; tandai dan tanyakan. Setelah audit selesai, commit perubahan dengan pesan seperti `Audit kontinuitas Bab 1`. Jika tidak ada perubahan, tetap buat commit checkpoint audit agar urutan proses terdokumentasi; jangan mengubah isi hanya untuk menciptakan diff.
+Perbaiki semua temuan yang tidak membutuhkan keputusan penulis. Jika ada konflik kanon atau keputusan mendasar yang belum jelas, jangan menebak; hentikan bagian yang terdampak dan minta keputusan. Setelah audit selesai, commit dengan pesan `Audit 1 - kontinuitas Bab 1`.
 
-### Lapis 3 — Audit bahasa, karakterisasi, dan pengalaman baca, lalu commit
+### Audit Lapis 2 — Bahasa dan karakterisasi, lalu commit
 
-Baca ulang bab sebagai karya fiksi, bukan sebagai dokumen perencanaan. Fokus audit:
+Periksa versi hasil Audit Lapis 1. Fokus:
 1. Bahasa Indonesia alami, idiomatis, dan sesuai konteks sosial serta kedekatan tokoh.
-2. Dialog terdengar seperti orang yang sedang berbicara, bukan menyampaikan ringkasan atau eksposisi kepada pembaca.
-3. Suara, pilihan kata, formalitas, humor, dan reaksi tiap tokoh konsisten tetapi tidak monoton.
+2. Dialog terdengar seperti percakapan, bukan wadah eksposisi.
+3. Suara, pilihan kata, formalitas, humor, dan reaksi tiap tokoh konsisten tanpa menjadi monoton.
 4. Emosi muncul dari situasi dan tindakan; hindari menjelaskan emosi berulang kali.
 5. Hindari kalimat terjemahan, diksi kaku, narasi laporan, frasa generik, klise, gestur otomatis, dan pola AI-slop.
 6. Periksa repetisi kata, struktur kalimat, gestur, reaksi, pembuka, penutup, dan pola dialog.
-7. Pacing memberi ruang pada momen penting tanpa pengisi atau penjelasan berlebihan.
-8. Setiap adegan punya fungsi; transisi dan penutup bab terasa wajar, tidak dipaksa menjadi cliffhanger.
-9. Terapkan seluruh Revision Notes aktif dan aturan gaya khusus dalam Story Bible.
+7. Pastikan karakter tidak berbicara atau bertindak hanya demi menyampaikan informasi kepada pembaca.
+8. Terapkan semua Revision Notes aktif dan aturan gaya khusus dalam Story Bible.
 
-Lakukan perbaikan yang memang meningkatkan kualitas tanpa merusak bagian yang sudah bekerja atau mengubah fakta. Commit dengan pesan seperti `Audit bahasa dan karakterisasi Bab 1`. Jika tidak ada perubahan, buat commit checkpoint tanpa mengubah isi.
+Perbaiki yang memang meningkatkan kualitas tanpa merusak bagian yang sudah bekerja atau mengubah fakta. Commit dengan pesan `Audit 2 - bahasa dan karakterisasi Bab 1`.
 
-### Pemeriksaan akhir — validasi ringan (tanpa commit terpisah)
+### Audit Lapis 3 — Editorial, ritme, dan pengalaman pembaca, lalu commit
 
-Setelah tiga commit, pastikan:
+Baca versi hasil Audit Lapis 2 secara utuh sebagai pembaca. Jangan hanya mencari kesalahan teknis. Fokus:
+1. Apakah pembuka memberi alasan untuk terus membaca tanpa mengulang pembuka bab sebelumnya?
+2. Apakah setiap adegan memiliki fungsi dan perubahan, bukan sekadar mengisi ruang?
+3. Apakah ritme seimbang; bagian penting mendapat ruang dan bagian penghubung tidak bertele-tele?
+4. Apakah transisi antarscene, perpindahan waktu/lokasi, dan pergantian fokus mudah diikuti?
+5. Apakah informasi diberikan pada saat yang tepat dan pembaca dapat memahami konteks tanpa penjelasan berlebihan?
+6. Apakah ketegangan, humor, romansa, dan emosi tumbuh wajar sesuai genre serta karakter?
+7. Apakah penutup terasa memuaskan untuk bab ini sekaligus memberi dorongan alami ke bab berikutnya, tanpa cliffhanger yang dipaksakan?
+8. Apakah ada bagian yang membingungkan, terasa janggal, terlalu cepat, terlalu lambat, atau tidak memberi nilai bagi cerita?
+
+Lakukan perbaikan akhir dengan menjaga hasil dua audit sebelumnya. Jangan menambah konflik atau kejutan baru hanya demi membuat bab lebih dramatis. Commit dengan pesan `Audit 3 - editorial akhir Bab 1`.
+
+### Validasi akhir setelah tiga audit (tanpa commit terpisah)
+
+Setelah empat checkpoint, pastikan:
 - File bab berada di lokasi dan memakai nama yang benar.
 - Statusnya tetap DRAF sampai disetujui penulis.
 - Tidak ada perubahan tak sengaja pada bab lain atau dokumen kanon.
-- Hasil akhir sudah memuat perbaikan dari lapis 2 dan 3.
-- Tiga checkpoint commit berurutan dan berada di branch yang benar.
+- Versi akhir memuat perbaikan dari ketiga audit.
+- Empat checkpoint commit berurutan dan berada di branch utama.
+- Tidak ada masalah besar yang disembunyikan demi menyelesaikan prosedur.
 
-Jika pemeriksaan akhir menemukan kesalahan, perbaiki dan buat commit tambahan dengan pesan yang menjelaskan perbaikan. Jangan menyembunyikan kegagalan audit demi mempertahankan jumlah commit.
+Jika pemeriksaan akhir menemukan kesalahan, perbaiki dan buat commit tambahan dengan pesan yang menjelaskan perbaikan. Jangan mempertahankan jumlah commit dengan mengorbankan kualitas.
+
+Jika suatu lapis audit tidak menemukan perubahan, tetap buat checkpoint commit tanpa perubahan isi agar urutan audit tercatat. Gunakan Git commit kosong (empty commit) bila tersedia; jangan membuat perubahan kosmetik atau mengubah teks tanpa alasan hanya untuk menghasilkan commit.
 
 ### Jika audit menemukan masalah besar
 
-Jika lapis 2 menemukan masalah yang mengubah arah cerita, motivasi inti, atau fakta kanon, jangan memaksakan penyelesaian. Hentikan perubahan yang bergantung pada keputusan tersebut, laporkan masalah, dan minta keputusan penulis. Audit lapis 3 dilakukan setelah versi logika/kanon cukup stabil.
+Jika Audit Lapis 1 menemukan masalah yang mengubah arah cerita, motivasi inti, atau fakta kanon, jangan memaksakan penyelesaian. Hentikan perubahan yang bergantung pada keputusan tersebut dan minta keputusan penulis. Audit berikutnya menunggu sampai persoalan itu cukup jelas.
+
+Jika Audit Lapis 2 atau 3 menemukan masalah yang memerlukan perubahan kanon, jangan menyelesaikannya diam-diam. Laporkan dampaknya dan minta keputusan penulis.
 
 ### Laporan setelah satu bab selesai
 
 Laporkan secara ringkas:
 - File bab dan status DRAF.
-- Tiga tahap yang telah dilakukan.
-- Temuan penting dan perbaikan pada tiap lapis.
-- Hal yang masih perlu keputusan penulis.
-- Tiga commit beserta tautannya.
+- Hasil penulisan dan swa-sunting.
+- Temuan serta perbaikan dari masing-masing tiga lapis audit.
+- Hal yang masih memerlukan keputusan penulis.
+- Empat checkpoint commit beserta tautannya.
+- Hasil validasi akhir.
 
-Jangan mengklaim bab sudah disetujui atau Story Facts sudah diperbarui.
+**Berhenti setelah laporan.** Jangan menulis bab berikutnya, membuat prompt bab berikutnya, atau menetapkan bab sebagai kanon sebelum penulis secara eksplisit menyetujui bab ini. Jika penulis meminta revisi, revisi bab yang sama dan ulangi audit yang relevan. Setelah persetujuan, baru lakukan prosedur pembaruan kanon pada Bagian 6.
 
 ## 6. Persetujuan bab dan pembaruan kanon
 

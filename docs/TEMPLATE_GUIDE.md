@@ -21,13 +21,13 @@ Dokumen ini hanya menjelaskan cara menggunakan repo template induk. Pada repo no
 
 ## Audit per bab
 
-Setiap bab melalui:
+Setiap bab melalui empat checkpoint commit:
 1. Penulisan, swa-sunting dasar, dan commit draf.
-2. Audit kontinuitas dan logika, perbaikan, lalu commit.
-3. Audit bahasa dan karakterisasi, perbaikan, lalu commit.
-4. Validasi akhir ringan.
+2. Audit Lapis 1: kontinuitas dan logika cerita, perbaikan, lalu commit.
+3. Audit Lapis 2: bahasa dan karakterisasi, perbaikan, lalu commit.
+4. Audit Lapis 3: editorial, ritme, dan pengalaman pembaca, perbaikan, lalu commit.
 
-Tiga commit adalah checkpoint proses. Commit draf tidak berarti bab telah disetujui. Setelah penulis menyetujui bab, Story Facts diperbarui dan di-commit secara terpisah.
+Setelah itu lakukan validasi akhir. Jika satu audit tidak menghasilkan perubahan, buat empty commit sebagai checkpoint; jangan membuat perubahan kosmetik. Jika audit menemukan persoalan kanon yang perlu keputusan penulis, hentikan bagian terkait dan tanyakan. Commit draf dan ketiga commit audit bukan persetujuan bab. Serahkan bab kepada penulis dan berhenti sampai ada persetujuan. Setelah penulis menyetujui bab, Story Facts diperbarui dan di-commit secara terpisah.
 
 ## Prinsip penggunaan
 
